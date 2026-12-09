@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Industry shakeout, Materials First</title>
+<meta name="claude:search" content="A deep-dive chapter on the 3D printing industry from a Stratasys strategy report: industry revenue growing while the listed printer makers lose money, printer shipments by price class, the revenue mix, the large companies that buy and compete, Five Forces by segment and PESTEL. Cobalt charts that sweep in like a recoater pass.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Barlow+Condensed:wght@700;800&family=Chivo:wght@800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/site.css">
+<style>
+.head{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:16px clamp(24px,4vw,56px);align-items:end;margin-bottom:clamp(18px,2.5vw,30px)}
+.head .lede{margin:0}
+@media(max-width:900px){.head{grid-template-columns:minmax(0,1fr)}}
+</style>
+</head>
+<body data-ch="industry">
+<!-- mf:nav --><nav class="mfbar" data-ch="industry" aria-label="Materials First"><div class="mfin"><a class="mfhome" href="../index.html"><svg viewBox="0 0 18 22" aria-hidden="true"><path d="M7.5 0h3v4h-3z" fill="currentColor" opacity=".55"/><path d="M2 4h14v7H2z" fill="currentColor"/><path d="M5.5 11h7l-2.4 4.6H7.9z" fill="currentColor"/><path d="M1 19.5h16" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg><span class="mfword">Materials First</span></a><div class="mflinks" id="mflinks"><a class="mflink" href="../report.html" style="--m:var(--ch-report)"><svg viewBox="0 0 12 12" aria-hidden="true"><path d="M2 1h5.5L10 3.5V11H2z" fill="none" stroke="currentColor" stroke-width="1.3"/><path d="M4 5.5h4M4 7.5h4M4 9.5h2.5" stroke="currentColor" stroke-width="1.1"/></svg>Full report</a><a class="mflink" href="../exhibits.html" style="--m:var(--ch-exhibits)"><svg viewBox="0 0 12 12" aria-hidden="true"><path d="M1 11.4h10" stroke="currentColor" stroke-width="1.2"/><path d="M2 6h2v5H2zM5 2.5h2V11H5zM8 7.5h2V11H8z" fill="currentColor"/></svg>Exhibits</a><span class="mfsep" aria-hidden="true"></span><a class="mflink" href="../chapters/industry.html" style="--m:var(--ch-industry)" aria-current="page"><svg viewBox="0 0 12 12" aria-hidden="true"><path d="M1 10h10v2H1zM2.5 7h7v2h-7zM4 4h4v2H4zM5.2 1h1.6v2H5.2z" fill="currentColor"/></svg>Industry</a><a class="mflink" href="../chapters/deals.html" style="--m:var(--ch-deals)"><svg viewBox="0 0 12 12" aria-hidden="true"><circle cx="6" cy="6" r="4.8" fill="none" stroke="currentColor" stroke-width="1.4"/><path d="M6.6 1.4 5 5.4l2.1 1L5.6 10.6" fill="none" stroke="currentColor" stroke-width="1.3"/></svg>Deal record</a><a class="mflink" href="../chapters/consumables.html" style="--m:var(--ch-consumables)"><svg viewBox="0 0 12 12" aria-hidden="true"><path d="M6 .8S2.2 5.5 2.2 8a3.8 3.8 0 0 0 7.6 0C9.8 5.5 6 .8 6 .8z" fill="currentColor"/></svg>Installed base</a><a class="mflink" href="../chapters/certified.html" style="--m:var(--ch-certified)"><svg viewBox="0 0 12 12" aria-hidden="true"><circle cx="6" cy="4.8" r="3.9" fill="none" stroke="currentColor" stroke-width="1.4"/><path d="m4.1 4.9 1.4 1.4 2.5-2.6" fill="none" stroke="currentColor" stroke-width="1.3"/><path d="M3.6 8.2 2.6 11.6l2-.8 1 1.4.4-3M8.4 8.2l1 3.4-2-.8-1 1.4" fill="none" stroke="currentColor" stroke-width="1.1"/></svg>Certified pair</a><a class="mflink" href="../chapters/capital.html" style="--m:var(--ch-capital)"><svg viewBox="0 0 12 12" aria-hidden="true"><path d="M2.4 1v9.6a1 1 0 0 0 1 1h5.2a1 1 0 0 0 1-1V1" fill="none" stroke="currentColor" stroke-width="1.4"/><path d="M3.1 6.2h5.8v4.6H3.1z" fill="currentColor"/></svg>Capital</a><a class="mflink" href="../chapters/plan.html" style="--m:var(--ch-plan)"><svg viewBox="0 0 12 12" aria-hidden="true"><path d="M1 6h10" stroke="currentColor" stroke-width="1.4"/><circle cx="2.6" cy="6" r="1.8" fill="currentColor"/><circle cx="6" cy="6" r="1.8" fill="currentColor"/><path d="m9.4 3.6 2.2 2.4-2.2 2.4-2.2-2.4z" fill="currentColor"/></svg>The plan</a></div></div></nav><script>{const s=document.getElementById("mflinks"),a=s&&s.querySelector("[aria-current]");if(a&&s.scrollWidth>s.clientWidth)s.scrollLeft=a.offsetLeft-(s.clientWidth-a.offsetWidth)/2}</script><!-- /mf:nav -->
+
+<header class="band field">
+<div class="wrap">
+<div class="head">
+<div><p class="kicker">Deep dive · from <a href="../report.html#s5">section 5, industry analysis</a></p>
+<h1>A shakeout inside a growing industry</h1></div>
+<p class="lede">Worldwide additive manufacturing revenue reached $24.2 billion in 2025, up 10.9%. The listed printer makers, added together, have made an operating loss in every year since 2014. The growth is real; it has not reached their accounts.</p>
+</div>
+<div class="fig tall sweep" data-ex="twin"></div>
+<div class="figs">
+<div><b>$24.2B</b><span>worldwide revenue in 2025, up 10.9%; growth was 25.9% in 2015</span></div>
+<div style="--c:var(--neg)" class="bad"><b>−$363.8M</b><span>the four listed makers' combined operating result, 2025</span></div>
+<div><b>+26%</b><span>entry-level printers shipped in 2025, over 90% from Chinese vendors</span></div>
+<div><b>15.86%</b><span>operating margin of US Machinery, the benchmark for returns</span></div>
+</div>
+</div>
+</header>
+
+<section class="band">
+<div class="wrap two">
+<div>
+<h2>The growth went to cheap printers, services and materials</h2>
+<div class="prose">
+<p>The volume is at the bottom of the market. Entry-level shipments rose 26% in 2025, almost all of them Chinese, while every higher price class fell: professional printers 15%, midrange 12%, industrial 3%. Industrial shipments then rose 18% in the first quarter of 2026, so the industrial dip may not last.</p>
+<p>The money is in what printers do after they are sold. Printing services were 48% of 2025 revenue and materials 20%, against 26% for the systems themselves. In 2024 materials revenue grew 20.1% while printer sales and servicing fell 1.5%. In the report's reading this is a shakeout inside an industry that is still growing.</p>
+</div>
+</div>
+<div>
+<h3 style="margin-top:4px">Change in printers shipped, 2025 against 2024</h3>
+<div data-ex="E8"></div>
+<p class="src">Source: CONTEXT, fourth-quarter 2025 release; its estimates. <a href="../exhibits.html#e8">Exhibit E8</a></p>
+<h3>What 2025's $24.2B was made of</h3>
+<div data-ex="mix"></div>
+<p class="src">Source: Wohlers Associates, powered by ASTM International, 2026.</p>
+</div>
+</div>
+</section>
+
+<section class="band tinted">
+<div class="wrap split">
+<div>
+<h2>The biggest players are customers and rivals at once</h2>
+<div class="prose">
+<p>Three large companies stand on both sides of the makers. HP sells printers and parts; GE Aerospace prints engine parts; Align prints the molds for its aligners, now prints its first device directly, and aims to print "millions of custom devices per day".</p>
+<p>Each of them outspends the four listed makers put together, on revenue and on research. Align alone spent about twice as much on R&amp;D in fiscal 2025 as Stratasys, 3D Systems, Velo3D and Nano Dimension combined. These are whole-company figures; none of the three reports what it spends on printing.</p>
+</div>
+</div>
+<div><div data-ex="E4" style="--c1:var(--ink3)"></div><p class="src">Fiscal 2025, US$ millions. Source: the seven companies' annual reports; sums by the author. <a href="../exhibits.html#e4">Exhibit E4</a></p></div>
+</div>
+</section>
+
+<section class="band">
+<div class="wrap">
+<div class="two" style="align-items:end"><h2>Five Forces split by segment, because each buys to a different specification</h2>
+<p class="lede" style="margin:0 0 14px">H means strong pressure on profits. Aerospace accepts a part only once it is qualified, so substitutes press least there; automotive buys at volume against injection molding, so buyers and substitutes press hardest.</p></div>
+<div class="tbl"><table class="heat">
+<thead><tr><th>Segment</th><th>Rivalry</th><th>Buyers</th><th>Suppliers</th><th>Substitutes</th><th>Entry</th></tr></thead>
+<tbody>
+<tr><td>Aerospace</td><td class="m">M</td><td class="lm">L to M</td><td class="mh">M to H</td><td class="l">L</td><td class="lm">L to M</td></tr>
+<tr><td>Medical devices</td><td class="h">H</td><td class="m">M</td><td class="mh">M to H</td><td class="m">M</td><td class="m">M</td></tr>
+<tr><td>Automotive</td><td class="h">H</td><td class="h">H</td><td class="nr">not rated</td><td class="h">H</td><td class="mh">M to H</td></tr>
+<tr><td>Military projects</td><td class="m">M</td><td class="mh">M to H</td><td class="nr">not rated</td><td class="nr">not rated</td><td class="lm">L to M</td></tr>
+</tbody></table></div>
+<p class="src">Ratings developed by the author with Claude (report section 5.3). Not rated, for thin evidence: medical implants, ceramics and jewelry.</p>
+<div class="two" style="margin-top:26px">
+<div class="prose"><h3>Certification mitigates risk; it does not lock the door</h3>
+<p>Qualifying a new aerospace composite material was described in 2005 as a process that "could consume up to five years and cost millions of dollars". A supplier already qualified, and on a customer's pre-approved list, saves the customer that effort, which a substitute process or a new entrant cannot easily copy.</p>
+<p>The protection is partial. Shared qualification databases let a rival show equivalence with one batch of material, a fast and low-cost route. And the role of pre-approved vendor lists is the author's judgment: no source read describes how customers use them.</p></div>
+<div class="prose"><h3>In automotive, printing competes with the mold</h3>
+<p>Automotive wants materials its customers like, or at least tolerate, at volume. In one cost study, printing was cheaper than injection molding only for runs of up to about 73,000 to 87,000 parts. No certification gate holds entrants off there, as the FAA's does in aerospace, and no procurement bar, as the defense rule below does.</p>
+<p><a href="../chapters/certified.html">Why the certified pair is the plan's core</a></p></div>
+</div>
+</div>
+</section>
+
+<section class="band tinted">
+<div class="wrap">
+<h2>PESTEL, ranked by what it means for the capital question</h2>
+<div class="chips">
+<div class="chip"><span class="tag hi">1 · Economic</span><h3>Printers fall first, materials hold</h3><p>When customers' capital budgets tighten, printer sales fall while materials follow the printers already in use: in 2024 systems revenue fell 25.2% and consumables rose 2.3%. Tariffs added about $5.6M of cost in 2025; Chinese printer exports rose 33% in units.</p></div>
+<div class="chip"><span class="tag hi">2 · Technological</span><h3>Expired patents opened the low end</h3><p>FDM patents expired in 2009 and SLS in 2014. Metal systems sold grew from 983 in 2016 to 3,793 in 2023, though industrial metal shipments fell 4% in 2025. Align's direct printing shows new applications still appear.</p></div>
+<div class="chip"><span class="tag hi">3 · Political</span><h3>Good for defense, a risk from Israel</h3><p>From 18 December 2026, NDAA section 849 bars Defense Department purchases of printers from covered nations' companies. Israeli grants of about $9.2M restrict moving know-how abroad.</p></div>
+<div class="chip"><span class="tag">4 · Legal</span><h3>Certification over patents</h3><p>The Patent Office found the asserted claims of two of the four Bambu Lab verdict patents unpatentable, subject to appeal, though they carry only $2.8M of the $27.6M award. Israel's tender-offer thresholds of 25%, 45% and 90% slow a change of control.</p></div>
+<div class="chip"><span class="tag">5 · Social</span><h3>Weak evidence, stated as a limit</h3><p>The 15% workforce cut of 2024 makes keeping materials talent a risk to a materials plan.</p></div>
+<div class="chip"><span class="tag">6 · Environmental</span><h3>A constraint, and an opening</h3><p>TPO, a photoinitiator, was classified toxic to reproduction from September 2025: a reformulation risk, and a chance for compliant materials.</p></div>
+</div>
+<p class="src">Report section 5.2; framework, Aguilar 1967.</p>
+</div>
+</section>
+
+<section class="band">
+<div class="wrap split">
+<div>
+<h2>Measured against Machinery, the makers have not earned their keep</h2>
+<div class="prose">
+<p>The report benchmarks returns against the US Machinery sector: an operating margin of 15.86%, a return on equity of 16.42% and a cost of capital of 7.70%. The listed makers, added together, earned an operating profit only from 2010 to 2013, and at most 14.6% of revenue, in 2011.</p>
+<p>Barriers to entry, in the author's assessment, are highest where qualification is required, lower where patents have expired, and moderate in the reseller channel. That is the map the plan follows: put capital where qualification keeps the price of entry high.</p>
+<p><a href="../report.html#s5-4">Section 5.4</a> · <a href="../report.html#appendix-a">Appendix A, the worksheet</a></p>
+</div>
+</div>
+<div><div class="fig" data-ex="E3"></div><p class="src">Operating income or loss of seven listed makers, summed over those reporting each year, US$ millions. <a href="../exhibits.html#e3">Exhibit E3</a></p></div>
+</div>
+</section>
+
+<!-- mf:foot --><footer class="mffoot band"><div class="wrap"><nav aria-label="Site"><a href="../index.html">Home</a> <a href="../report.html">Full report</a> <a href="../exhibits.html">Exhibits</a> <a href="../report.html#references">References</a> <a href="../report.html#appendix-b">AI-use citations</a></nav><p><b>Materials First</b> is a Quantic Executive MBA capstone strategy report by Travis Neal, submitted on 15 November 2026, with data to close of business on 11 November 2026. It is an academic analysis of public filings and other cited sources: it is not investment advice, and it is not affiliated with or endorsed by Stratasys Ltd. or any other company named.</p><p>Every chart on this site is redrawn from the research notes behind the report, by the same code that drew its exhibits. The report was written with Claude (Anthropic); each use is cited in Appendix B, and each section says how it was written.</p></div></footer><!-- /mf:foot -->
+<script src="../assets/notes-data.js"></script>
+<script src="../assets/charts.js"></script>
+</body>
+</html>

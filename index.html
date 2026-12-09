@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Materials First</title>
+<meta name="claude:search" content="Home page of a capstone strategy report on Stratasys, the 3D printer maker, and how it should use its capital to 2029. A 3D printer nozzle prints the company's revenue history as a physical bar chart, layer by layer, above a short summary, key figures and cards leading to six illustrated deep-dive chapters, an exhibit gallery and the full report.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Barlow+Condensed:wght@600;700;800&family=Chivo:wght@800&family=Source+Serif+4:opsz,wght@8..60,700&family=Saira+Condensed:wght@700&family=Red+Hat+Display:wght@800&family=Manrope:wght@800&family=Figtree:wght@800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/site.css">
+<style>
+.top{padding-bottom:0}
+.title{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:16px 40px;align-items:end}
+.title h1{font-size:clamp(58px,10vw,138px);line-height:.9;letter-spacing:-.025em}
+.title .q{font:600 clamp(19px,1.9vw,24px)/1.3 var(--text);max-width:30ch;margin:0}
+.title .meta{grid-column:1/-1;margin:0}
+.print{position:relative;height:clamp(300px,40vw,470px);margin-top:clamp(8px,1.5vw,18px);
+--m-top:light-dark(#3b342c,#f7c665);--m-front:light-dark(#201b16,#e39a26);--m-side:light-dark(#2c261f,#b97615);
+--m-layer:light-dark(rgba(255,255,255,.09),rgba(60,30,0,.22));--plate:light-dark(#c8c6bf,#2a2723);--plate-edge:light-dark(#aeaba3,#3a3631);
+--plate-grid:light-dark(#b7b4ac,#34312c);--noz:light-dark(#e8960f,#d9d4ca);--noz-dark:light-dark(#9a5b00,#8d877c);--lab:light-dark(#17130e,#f4efe7);--lab2:light-dark(#4b453b,#bdb5a8)}
+.print canvas{position:absolute;inset:0;width:100%;height:100%}
+.print .probe{position:absolute;width:0;height:0;overflow:hidden}
+.printbar{display:flex;flex-wrap:wrap;gap:8px 18px;align-items:center;justify-content:space-between;padding:10px 0 18px;border-bottom:1px solid color-mix(in srgb,var(--ink) 18%,transparent)}
+.printbar p{margin:0;font-size:15px;color:var(--ink2)}
+.printbar button{background:transparent}
+.field .figs div{border-top-color:var(--ink)}
+.short{display:grid;grid-template-columns:minmax(0,6fr) minmax(0,5fr);gap:clamp(24px,4vw,64px);align-items:start}
+.answer{font:600 clamp(21px,2.1vw,27px)/1.35 var(--text);color:var(--ink);margin:0 0 18px;max-width:34ch}
+.why{list-style:none;padding:0;margin:0;display:grid;gap:18px}
+.why li{display:grid;grid-template-columns:auto minmax(0,1fr);gap:4px 14px}
+.why b{grid-column:2;font-size:18px;line-height:1.3}
+.why span{grid-column:2;color:var(--ink2)}
+.why i{grid-row:1/3;display:block;width:30px;height:22px;margin-top:3px;border-radius:4px 4px 1px 1px;background:repeating-linear-gradient(to bottom,var(--hue) 0 3px,color-mix(in srgb,var(--hue) 55%,var(--bg)) 3px 4px)}
+.moves{counter-reset:m;list-style:none;padding:0;margin:0;display:grid;gap:0}
+.moves li{display:grid;grid-template-columns:2.2em minmax(0,1fr) auto;gap:2px 12px;padding:11px 0;border-bottom:1px solid var(--line);align-items:baseline}
+.moves li::before{counter-increment:m;content:counter(m);font:800 22px/1 "Barlow Condensed",sans-serif;color:var(--acc)}
+.moves .c{font-weight:700;white-space:nowrap;font-variant-numeric:tabular-nums}
+.moves li.gate::before{content:"◆";color:var(--neg);font-size:18px}
+.ask{margin:22px 0 0;padding:18px 20px;background:var(--panel);border-radius:10px}
+.ask p{margin:0;color:var(--ink)}
+.ask small{display:block;color:var(--ink3);margin-top:8px;font-size:14px}
+.exlist{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,250px),1fr));gap:2px 26px;margin:18px 0 0;padding:0;list-style:none}
+.exlist a{display:grid;grid-template-columns:3em minmax(0,1fr);gap:10px;padding:10px 0;border-bottom:1px solid var(--line);color:var(--ink);text-decoration:none;align-items:baseline}
+.exlist a:hover b{color:var(--acc)}
+.exlist b{font:800 20px/1 "Barlow Condensed",sans-serif;color:var(--ink3)}
+.exlist span{font-size:15.5px;line-height:1.35}
+.made{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(20px,3vw,40px)}
+.made h3{margin-top:0}
+.made p{color:var(--ink2);font-size:16px}
+.made .n{font:800 clamp(30px,3.2vw,40px)/1 "Barlow Condensed",sans-serif;display:block;margin-bottom:6px;color:var(--ink)}
+@media(max-width:900px){.short,.made{grid-template-columns:minmax(0,1fr)}.title{grid-template-columns:minmax(0,1fr)}}
+</style>
+</head>
+<body data-ch="home">
+<!-- mf:nav --><nav class="mfbar" data-ch="home" aria-label="Materials First"><div class="mfin"><a class="mfhome" href="index.html" aria-current="page"><svg viewBox="0 0 18 22" aria-hidden="true"><path d="M7.5 0h3v4h-3z" fill="currentColor" opacity=".55"/><path d="M2 4h14v7H2z" fill="currentColor"/><path d="M5.5 11h7l-2.4 4.6H7.9z" fill="currentColor"/><path d="M1 19.5h16" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg><span class="mfword">Materials First</span></a><div class="mflinks" id="mflinks"><a class="mflink" href="report.html" style="--m:var(--ch-report)"><svg viewBox="0 0 12 12" aria-hidden="true"><path d="M2 1h5.5L10 3.5V11H2z" fill="none" stroke="currentColor" stroke-width="1.3"/><path d="M4 5.5h4M4 7.5h4M4 9.5h2.5" stroke="currentColor" stroke-width="1.1"/></svg>Full report</a><a class="mflink" href="exhibits.html" style="--m:var(--ch-exhibits)"><svg viewBox="0 0 12 12" aria-hidden="true"><path d="M1 11.4h10" stroke="currentColor" stroke-width="1.2"/><path d="M2 6h2v5H2zM5 2.5h2V11H5zM8 7.5h2V11H8z" fill="currentColor"/></svg>Exhibits</a><span class="mfsep" aria-hidden="true"></span><a class="mflink" href="chapters/industry.html" style="--m:var(--ch-industry)"><svg viewBox="0 0 12 12" aria-hidden="true"><path d="M1 10h10v2H1zM2.5 7h7v2h-7zM4 4h4v2H4zM5.2 1h1.6v2H5.2z" fill="currentColor"/></svg>Industry</a><a class="mflink" href="chapters/deals.html" style="--m:var(--ch-deals)"><svg viewBox="0 0 12 12" aria-hidden="true"><circle cx="6" cy="6" r="4.8" fill="none" stroke="currentColor" stroke-width="1.4"/><path d="M6.6 1.4 5 5.4l2.1 1L5.6 10.6" fill="none" stroke="currentColor" stroke-width="1.3"/></svg>Deal record</a><a class="mflink" href="chapters/consumables.html" style="--m:var(--ch-consumables)"><svg viewBox="0 0 12 12" aria-hidden="true"><path d="M6 .8S2.2 5.5 2.2 8a3.8 3.8 0 0 0 7.6 0C9.8 5.5 6 .8 6 .8z" fill="currentColor"/></svg>Installed base</a><a class="mflink" href="chapters/certified.html" style="--m:var(--ch-certified)"><svg viewBox="0 0 12 12" aria-hidden="true"><circle cx="6" cy="4.8" r="3.9" fill="none" stroke="currentColor" stroke-width="1.4"/><path d="m4.1 4.9 1.4 1.4 2.5-2.6" fill="none" stroke="currentColor" stroke-width="1.3"/><path d="M3.6 8.2 2.6 11.6l2-.8 1 1.4.4-3M8.4 8.2l1 3.4-2-.8-1 1.4" fill="none" stroke="currentColor" stroke-width="1.1"/></svg>Certified pair</a><a class="mflink" href="chapters/capital.html" style="--m:var(--ch-capital)"><svg viewBox="0 0 12 12" aria-hidden="true"><path d="M2.4 1v9.6a1 1 0 0 0 1 1h5.2a1 1 0 0 0 1-1V1" fill="none" stroke="currentColor" stroke-width="1.4"/><path d="M3.1 6.2h5.8v4.6H3.1z" fill="currentColor"/></svg>Capital</a><a class="mflink" href="chapters/plan.html" style="--m:var(--ch-plan)"><svg viewBox="0 0 12 12" aria-hidden="true"><path d="M1 6h10" stroke="currentColor" stroke-width="1.4"/><circle cx="2.6" cy="6" r="1.8" fill="currentColor"/><circle cx="6" cy="6" r="1.8" fill="currentColor"/><path d="m9.4 3.6 2.2 2.4-2.2 2.4-2.2-2.4z" fill="currentColor"/></svg>The plan</a></div></div></nav><script>{const s=document.getElementById("mflinks"),a=s&&s.querySelector("[aria-current]");if(a&&s.scrollWidth>s.clientWidth)s.scrollLeft=a.offsetLeft-(s.clientWidth-a.offsetWidth)/2}</script><!-- /mf:nav -->
+
+<header class="band field top">
+<div class="wrap">
+<p class="kicker">A capstone strategy report on Stratasys Ltd. · Quantic Executive MBA · November 2026</p>
+<div class="title">
+<h1>Materials First</h1>
+<p class="q">How should Stratasys use its capital over the next three years, to September 2029, to return to profitable growth?</p>
+<p class="meta">Travis Neal · Solo project · Submitted 15 November 2026 · Data to close of business, 11 November 2026</p>
+</div>
+<div class="print" id="print" role="img" aria-label="Stratasys revenue from 2010 to 2025, drawn as a 3D-printed bar chart: it rises from $117.8 million in 2010 to a peak of $750.1 million in 2014 and falls to $551.1 million in 2025.">
+<canvas id="printer"></canvas>
+<span class="probe" aria-hidden="true"><i style="color:var(--m-top)"></i><i style="color:var(--m-front)"></i><i style="color:var(--m-side)"></i><i style="color:var(--m-layer)"></i><i style="color:var(--plate)"></i><i style="color:var(--plate-edge)"></i><i style="color:var(--plate-grid)"></i><i style="color:var(--noz)"></i><i style="color:var(--noz-dark)"></i><i style="color:var(--lab)"></i><i style="color:var(--lab2)"></i></span>
+</div>
+<div class="printbar">
+<p>Stratasys revenue, US$ millions, 2010 to 2025, printed a layer at a time: a peak of $750.1M in 2014, then down to $551.1M.</p>
+<button type="button" id="reprint">Print it again</button>
+</div>
+<div class="figs" style="padding-bottom:clamp(28px,4vw,52px)">
+<div><b>$551.1M</b><span>revenue in 2025, down from $651.5M in 2022</span></div>
+<div class="bad"><b>−12.2%</b><span>return on invested capital in 2025, against an 11% hurdle</span></div>
+<div><b>$210.7M</b><span>cash and deposits at 30 September 2026, and no debt</span></div>
+<div class="bad"><b>9 of 10</b><span>deals traced failed the five-year test; none passed</span></div>
+<div class="acc"><b>$31.5–46.5M</b><span>free capital over three years, base case, after $95M kept in hand</span></div>
+</div>
+</div>
+</header>
+
+<section class="band" id="tldr">
+<div class="wrap short">
+<div>
+<h2>The short version: build the materials, don't buy the growth</h2>
+<p class="lede" style="margin-bottom:18px">Stratasys, one of the largest listed makers of polymer 3D printers, has stopped growing and has reported a net loss in every year since 2013. It still has money to spend. The report asks where that money should go.</p>
+<p class="answer">Spend the free capital on materials for printer-and-material pairs certified by an independent body, built in-house, in stages that must each show a path above an 11% hurdle. Money that can't clear the hurdle goes back to shareholders as share repurchases.</p>
+<ul class="why">
+<li><i></i><b>Buying growth failed the industry's own test.</b><span>Of 10 closed deals traced, 9 took a goodwill write-off within five years and none passed. Stratasys alone wrote off $1,431M of goodwill in 2014, 2015 and 2020. <a href="chapters/deals.html">The deal record</a></span></li>
+<li><i></i><b>Building has the better record, though not a guaranteed one.</b><span>Makers that grew by building their own products, such as Creality and Formlabs, grew faster and were mostly profitable; the makers that grew by buying lost money every year. Some builders lost money too. <a href="chapters/deals.html#builders">Builders against buyers</a></span></li>
+<li><i></i><b>The certified pair is what is hard to copy.</b><span>A customer who qualifies a part on one printer, material and firmware must qualify it again to switch. From 2022 to 2025 systems revenue fell 41.4% while consumables rose 9.3%, so the business rests more and more on printers already installed. <a href="chapters/certified.html">The certified pair</a></span></li>
+</ul>
+</div>
+<div>
+<h3 style="margin-top:6px">The plan, within about $45M over three years</h3>
+<ol class="moves">
+<li><span>Shift R&amp;D toward materials for qualified pairs in aerospace and defense and in dental, back toward its 2024 level</span><span class="c">within budget</span></li>
+<li><span>Run 6 to 8 qualification programs in three waves of 2 or 3, one wave per stage gate</span><span class="c">up to $20M</span></li>
+<li><span>Co-develop and license with resin makers and qualification bodies</span><span class="c">little cash</span></li>
+<li><span>Take small stakes in materials companies, materials only</span><span class="c">up to $15M</span></li>
+<li><span>Pilot one new application, with printers placed as the vehicle</span><span class="c">up to $10M</span></li>
+<li class="gate"><span>Every 12 months from Q4 2027, a program with no credible path above 11% hands its money back through repurchases</span><span class="c">$48.0M room</span></li>
+</ol>
+<div class="ask"><p><strong>The decision asked of the board:</strong> approve the staged plan and its first gate, with the capital limits above and repurchases as the benchmark.</p>
+<small>Leading risk: competition for the installed base, as fewer printers are added while rivals sell materials for those in place. Others: a change of control, qualification running past the horizon, Israel and tariffs.</small></div>
+<p class="small" style="margin-top:14px">Summarized for this site from the report's executive summary and sections 7 to 11. <a href="chapters/plan.html">The plan in detail</a></p>
+</div>
+</div>
+</section>
+
+<hr class="layers">
+
+<section class="band" id="chapters">
+<div class="wrap">
+<h2>Six deep dives, each built from one part of the report</h2>
+<p class="lede">Each chapter takes one finding further than the report had room for, with its own charts drawn from the research notes behind it.</p>
+<div class="cards">
+<a class="card" data-ch="industry" href="chapters/industry.html"><span class="swatch"><i></i><span>Industry</span></span><b>A shakeout inside a growing industry</b><span class="q">Worldwide revenue rose 10.9% to $24.2B in 2025, yet the listed printer makers together have made an operating loss every year since 2014.</span><span class="has">Section 5 · Exhibits E3, E4, E8, E10</span></a>
+<a class="card" data-ch="deals" href="chapters/deals.html"><span class="swatch"><i></i><span>Deal record</span></span><b>Buying growth failed the test</b><span class="q">Nine of ten deals took a write-off within five years, and printing businesses sold since 2021 fetched 17 cents or less on the dollar.</span><span class="has">Section 7 · Exhibits E2, E5</span></a>
+<a class="card" data-ch="consumables" href="chapters/consumables.html"><span class="swatch"><i></i><span>Installed base</span></span><b>The installed base pays the bills</b><span class="q">Consumables and services were 76.1% of 2025 revenue. Materials follow printers, so fewer new printers is the slow risk.</span><span class="has">Sections 6.1 and 10 · Exhibits E1, E9</span></a>
+<a class="card" data-ch="certified" href="chapters/certified.html"><span class="swatch"><i></i><span>Certified pair</span></span><b>The certified pair</b><span class="q">A material qualified with one printer spares the customer years of testing. Under the plan, no rival rates above 2 on it.</span><span class="has">Sections 6.3 and 8 · Exhibit E12</span></a>
+<a class="card" data-ch="capital" href="chapters/capital.html"><span class="swatch"><i></i><span>Capital</span></span><b>Capital, the hurdle and eight options</b><span class="q">How much is free, what it has to earn, and eight ways to spend it, scored, with weights you can change.</span><span class="has">Sections 6.5 and 9 · Exhibits E6, E7</span></a>
+<a class="card" data-ch="plan" href="chapters/plan.html"><span class="swatch"><i></i><span>The plan</span></span><b>Three waves, two gates</b><span class="q">Qualification restaged into waves that respect its minimum time, a scorecard to hold it to, and who has to be won over.</span><span class="has">Sections 10 to 12 · Exhibit E11</span></a>
+</div>
+</div>
+</section>
+
+<section class="band tinted" id="exhibits">
+<div class="wrap two">
+<div>
+<h2>Twelve exhibits, each redrawn live with a deep dive</h2>
+<p class="lede">Every chart in the report is redrawn here from the figures in the research notes, by the same code that drew the originals. Each gets a page section on how to read it, what it leaves out, and its figures in a table.</p>
+<p><a class="btn" href="exhibits.html">Open the exhibits</a> <a class="btn" href="report.html">Read the full report</a></p>
+</div>
+<ul class="exlist">
+<li><a href="exhibits.html#e1"><b>E1</b><span>Revenue and net income, 2010 to 2025</span></a></li>
+<li><a href="exhibits.html#e2"><b>E2</b><span>Goodwill, and what was written off</span></a></li>
+<li><a href="exhibits.html#e3"><b>E3</b><span>The listed makers' combined operating result</span></a></li>
+<li><a href="exhibits.html#e4"><b>E4</b><span>Three large companies against four makers</span></a></li>
+<li><a href="exhibits.html#e5"><b>E5</b><span>Price paid in nine deals</span></a></li>
+<li><a href="exhibits.html#e6"><b>E6</b><span>Share price at each year end</span></a></li>
+<li><a href="exhibits.html#e7"><b>E7</b><span>Cash and short-term deposits</span></a></li>
+<li><a href="exhibits.html#e8"><b>E8</b><span>Printers shipped, by price class</span></a></li>
+<li><a href="exhibits.html#e9"><b>E9</b><span>Systems against consumables</span></a></li>
+<li><a href="exhibits.html#e10"><b>E10</b><span>Industry revenue and growth</span></a></li>
+<li><a href="exhibits.html#e11"><b>E11</b><span>The action plan to September 2029</span></a></li>
+<li><a href="exhibits.html#e12"><b>E12</b><span>The strategy canvas</span></a></li>
+</ul>
+</div>
+</section>
+
+<section class="band" id="method">
+<div class="wrap">
+<h2>Built from primary sources, and checked by machine</h2>
+<div class="made" style="margin-top:20px">
+<div><span class="n">626</span><h3>sources, all fetched</h3><p>Company filings with the SEC for twelve listed makers and three large users, court records and Patent Office decisions, government texts, Hong Kong and Shanghai exchange filings, and industry publishers. Analyst reports were not used. The SEC's structured data added 218,461 tagged facts from 601 filings.</p></div>
+<div><span class="n">0 failed</span><h3>in the final check</h3><p>Drillcore, a fact-checker the author built for the project, held 4,147 quotations and figures to the stored copies of their sources, with 9 waived by hand for stated reasons. Of 1,593 figures compared with the companies' own tagged facts, 1,582 match and none mismatch.</p></div>
+<div><span class="n">Appendix B</span><h3>cites every AI use</h3><p>The report was written with Claude, in working sessions, and every section says how. Each use is cited in Quantic's format with its exact prompt. <a href="report.html#appendix-b">Read the citations</a></p></div>
+</div>
+<blockquote style="max-width:60ch;margin-top:30px"><p>"I had to scrap an entire argument that the customer base would flee once materials were locked. … The data just doesn't support the common sentiment—or at least the available data doesn't."</p><cite>The author, section 13, on what testing his views against the filings changed</cite></blockquote>
+</div>
+</section>
+
+<!-- mf:foot --><footer class="mffoot band"><div class="wrap"><nav aria-label="Site"><a href="index.html">Home</a> <a href="report.html">Full report</a> <a href="exhibits.html">Exhibits</a> <a href="report.html#references">References</a> <a href="report.html#appendix-b">AI-use citations</a></nav><p><b>Materials First</b> is a Quantic Executive MBA capstone strategy report by Travis Neal, submitted on 15 November 2026, with data to close of business on 11 November 2026. It is an academic analysis of public filings and other cited sources: it is not investment advice, and it is not affiliated with or endorsed by Stratasys Ltd. or any other company named.</p><p>Every chart on this site is redrawn from the research notes behind the report, by the same code that drew its exhibits. The report was written with Claude (Anthropic); each use is cited in Appendix B, and each section says how it was written.</p></div></footer><!-- /mf:foot -->
+<script src="assets/notes-data.js"></script>
+<script>
+{
+const box = document.getElementById("print"), cv = document.getElementById("printer"), ctx = cv.getContext("2d");
+const rows = window.MF_NOTES.long_run.map(r => [r.year, r.revenue]);
+const reduce = matchMedia("(prefers-reduced-motion: reduce)").matches;
+const n = rows.length, bw = .64, bd = .7, ZMAX = 5.2, LAYER = .085, DUR = 6200;
+const zOf = v => v / 800 * ZMAX, zTop = Math.max(...rows.map(r => zOf(r[1])));
+let W = 0, H = 0, C = {}, t0 = null, raf = 0, finished = false, P;
+const read = () => { const k = ["top", "front", "side", "layer", "plate", "edge", "grid", "noz", "nozd", "lab", "lab2"];
+  box.querySelectorAll(".probe i").forEach((el, i) => { C[k[i]] = getComputedStyle(el).color; }); };
+const fit = () => {
+  const ex = [1, .2], ey = [-.46, .3], pts = [];
+  for (const X of [-.7, n + .2]) for (const Y of [-.5, bd + .6]) for (const Z of [0, zTop + 1.6]) pts.push([X * ex[0] + Y * ey[0], X * ex[1] + Y * ey[1] - Z]);
+  const xs = pts.map(p => p[0]), ys = pts.map(p => p[1]), padB = 34, padT = 6;
+  const s = Math.min((W - 8) / (Math.max(...xs) - Math.min(...xs)), (H - padB - padT) / (Math.max(...ys) - Math.min(...ys)));
+  const ox = (W - (Math.max(...xs) - Math.min(...xs)) * s) / 2 - Math.min(...xs) * s, oy = padT - Math.min(...ys) * s;
+  P = (X, Y, Z) => [ox + (X * ex[0] + Y * ey[0]) * s, oy + (X * ex[1] + Y * ey[1] - Z) * s];
+};
+const poly = (pts, fill) => { ctx.beginPath(); pts.forEach((p, i) => i ? ctx.lineTo(p[0], p[1]) : ctx.moveTo(p[0], p[1])); ctx.closePath(); ctx.fillStyle = fill; ctx.fill(); };
+const seg = (a, b, col, w = 1) => { ctx.beginPath(); ctx.moveTo(a[0], a[1]); ctx.lineTo(b[0], b[1]); ctx.strokeStyle = col; ctx.lineWidth = w; ctx.stroke(); };
+function frame(zc, done) {
+  ctx.clearRect(0, 0, W, H);
+  const x0 = -.7, x1 = n + .2, y0 = -.5, y1 = bd + .6, th = .16;
+  poly([P(x0, y1, 0), P(x1, y1, 0), P(x1, y1, -th), P(x0, y1, -th)], C.edge);
+  poly([P(x1, y0, 0), P(x1, y1, 0), P(x1, y1, -th), P(x1, y0, -th)], C.edge);
+  poly([P(x0, y0, 0), P(x1, y0, 0), P(x1, y1, 0), P(x0, y1, 0)], C.plate);
+  for (let X = Math.ceil(x0); X <= x1; X += 1) seg(P(X, y0, 0), P(X, y1, 0), C.grid);
+  for (const Y of [0, bd]) seg(P(x0, Y, 0), P(x1, Y, 0), C.grid);
+  const active = [];
+  rows.forEach(([yr, v], i) => {
+    const X = i + (1 - bw) / 2, h = Math.min(zOf(v), zc);
+    if (zOf(v) > zc) active.push(i);
+    if (h <= 0) return;
+    const a = X, b = X + bw;
+    poly([P(a, bd, 0), P(b, bd, 0), P(b, bd, h), P(a, bd, h)], C.front);
+    poly([P(b, 0, 0), P(b, bd, 0), P(b, bd, h), P(b, 0, h)], C.side);
+    poly([P(a, 0, h), P(b, 0, h), P(b, bd, h), P(a, bd, h)], C.top);
+    for (let z = LAYER; z < h - .01; z += LAYER) { seg(P(a, bd, z), P(b, bd, z), C.layer); seg(P(b, 0, z), P(b, bd, z), C.layer); }
+  });
+  ctx.font = `600 ${W < 560 ? 11.5 : 13}px Barlow, system-ui, sans-serif`;
+  ctx.textAlign = "center";
+  const step = W < 460 ? 3 : W < 720 ? 2 : 1;
+  rows.forEach(([yr], i) => { if ((n - 1 - i) % step) return; const p = P(i + .5, y1, -th); ctx.fillStyle = C.lab2; ctx.fillText(String(yr), p[0], p[1] + 17); });
+  if (done) {
+    ctx.font = `700 ${W < 560 ? 13 : 15}px Barlow, system-ui, sans-serif`;
+    for (const i of [0, 4, 15]) { const p = P(i + .5, bd / 2, zOf(rows[i][1])); ctx.fillStyle = C.lab; ctx.fillText("$" + rows[i][1].toFixed(1) + "M", p[0], p[1] - 12); }
+  } else if (active.length) {
+    const lo = active[0] + (1 - bw) / 2, hi = active[active.length - 1] + (1 + bw) / 2, span = Math.max(hi - lo, .01);
+    const ph = (zc / LAYER / 4) % 2, xN = ph < 1 ? lo + span * ph : hi - span * (ph - 1);
+    seg(P(-.7, bd / 2, zc + 1.15), P(n + .2, bd / 2, zc + 1.15), C.nozd, 3);
+    const b = P(xN, bd / 2, zc), u = Math.max(7, W / 110);
+    ctx.fillStyle = C.nozd; ctx.fillRect(b[0] - u * .35, b[1] - u * 5.2, u * .7, u * 1.6);
+    ctx.fillStyle = C.noz; ctx.fillRect(b[0] - u * 1.2, b[1] - u * 3.8, u * 2.4, u * 2);
+    ctx.beginPath(); ctx.moveTo(b[0] - u * .7, b[1] - u * 1.8); ctx.lineTo(b[0] + u * .7, b[1] - u * 1.8); ctx.lineTo(b[0] + u * .18, b[1] - u * .5); ctx.lineTo(b[0] - u * .18, b[1] - u * .5); ctx.closePath(); ctx.fillStyle = C.nozd; ctx.fill();
+    ctx.beginPath(); ctx.arc(b[0], b[1] - u * .15, u * .32, 0, Math.PI * 2); ctx.fillStyle = C.top; ctx.fill();
+  }
+}
+const ease = t => 1 - (1 - t) ** 1.6;
+function tick(now) {
+  if (t0 == null) t0 = now;
+  const t = Math.min((now - t0) / DUR, 1), zc = ease(t) * (zTop + .02);
+  finished = t >= 1;
+  frame(zc, finished);
+  if (!finished) raf = requestAnimationFrame(tick);
+}
+function size() {
+  const dpr = Math.min(devicePixelRatio || 1, 2);
+  W = box.clientWidth; H = box.clientHeight;
+  cv.width = W * dpr; cv.height = H * dpr; ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+  read(); fit();
+  if (reduce || finished) frame(zTop + 1, true);
+}
+function start() { cancelAnimationFrame(raf); finished = false; if (reduce) { finished = true; frame(zTop + 1, true); return; } t0 = null; raf = requestAnimationFrame(tick); }
+const sizer = new ResizeObserver(size);
+sizer.observe(box);
+const recolour = () => { read(); if (finished) frame(zTop + 1, true); };
+matchMedia("(prefers-color-scheme: dark)").addEventListener("change", recolour);
+const themeWatch = new MutationObserver(recolour);
+themeWatch.observe(document.documentElement, {attributes: true, attributeFilter: ["data-theme"]});
+document.getElementById("reprint").addEventListener("click", start);
+size();
+start();
+}
+</script>
+</body>
+</html>

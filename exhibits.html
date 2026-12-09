@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Materials First exhibits</title>
+<meta name="claude:search" content="A gallery of the twelve charts in a strategy report on Stratasys, each redrawn live with hover values, a finding as its title, notes on how to read it and what it leaves out, its source, and its figures in a table. Like the graphics desk of a financial newspaper.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Barlow+Condensed:wght@700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/site.css">
+<style>
+.exrow{position:relative;display:flex;gap:4px;overflow-x:auto;padding:10px max(5vw,16px);border-bottom:1px solid var(--line);background:var(--bg);scrollbar-width:thin}
+.exrow a{flex:none;font:700 15px/1 "Barlow Condensed",sans-serif;color:var(--ink2);text-decoration:none;padding:10px 12px;border-radius:16px}
+.exrow a:hover{background:var(--panel);color:var(--ink)}
+@media(min-width:900px){.exrow{position:sticky;top:54px;z-index:30}}
+.ex{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,4fr);gap:clamp(22px,3.5vw,52px);align-items:start;padding-block:clamp(34px,4.5vw,60px);border-bottom:7px solid transparent;border-image:repeating-linear-gradient(to bottom,var(--line) 0 1px,transparent 1px 3px) 7}
+.ex:last-child{border-bottom:0}
+.ex .no{font:800 15px/1 "Barlow Condensed",sans-serif;color:var(--acc);margin:0 0 10px}
+.ex h2{font-size:clamp(25px,2.7vw,33px);max-width:24ch}
+.ex .notes h3{font:700 16px/1.3 var(--text);margin:0 0 4px}
+.ex .notes p{font-size:15.5px;color:var(--ink2);margin:0 0 16px}
+.ex .notes .src{font-size:13.5px}
+.ex details{margin-top:14px}
+.ex details table{font-size:14px}
+@media(max-width:900px){.ex{grid-template-columns:minmax(0,1fr)}}
+</style>
+</head>
+<body data-ch="exhibits">
+<!-- mf:nav --><nav class="mfbar" data-ch="exhibits" aria-label="Materials First"><div class="mfin"><a class="mfhome" href="index.html"><svg viewBox="0 0 18 22" aria-hidden="true"><path d="M7.5 0h3v4h-3z" fill="currentColor" opacity=".55"/><path d="M2 4h14v7H2z" fill="currentColor"/><path d="M5.5 11h7l-2.4 4.6H7.9z" fill="currentColor"/><path d="M1 19.5h16" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg><span class="mfword">Materials First</span></a><div class="mflinks" id="mflinks"><a class="mflink" href="report.html" style="--m:var(--ch-report)"><svg viewBox="0 0 12 12" aria-hidden="true"><path d="M2 1h5.5L10 3.5V11H2z" fill="none" stroke="currentColor" stroke-width="1.3"/><path d="M4 5.5h4M4 7.5h4M4 9.5h2.5" stroke="currentColor" stroke-width="1.1"/></svg>Full report</a><a class="mflink" href="exhibits.html" style="--m:var(--ch-exhibits)" aria-current="page"><svg viewBox="0 0 12 12" aria-hidden="true"><path d="M1 11.4h10" stroke="currentColor" stroke-width="1.2"/><path d="M2 6h2v5H2zM5 2.5h2V11H5zM8 7.5h2V11H8z" fill="currentColor"/></svg>Exhibits</a><span class="mfsep" aria-hidden="true"></span><a class="mflink" href="chapters/industry.html" style="--m:var(--ch-industry)"><svg viewBox="0 0 12 12" aria-hidden="true"><path d="M1 10h10v2H1zM2.5 7h7v2h-7zM4 4h4v2H4zM5.2 1h1.6v2H5.2z" fill="currentColor"/></svg>Industry</a><a class="mflink" href="chapters/deals.html" style="--m:var(--ch-deals)"><svg viewBox="0 0 12 12" aria-hidden="true"><circle cx="6" cy="6" r="4.8" fill="none" stroke="currentColor" stroke-width="1.4"/><path d="M6.6 1.4 5 5.4l2.1 1L5.6 10.6" fill="none" stroke="currentColor" stroke-width="1.3"/></svg>Deal record</a><a class="mflink" href="chapters/consumables.html" style="--m:var(--ch-consumables)"><svg viewBox="0 0 12 12" aria-hidden="true"><path d="M6 .8S2.2 5.5 2.2 8a3.8 3.8 0 0 0 7.6 0C9.8 5.5 6 .8 6 .8z" fill="currentColor"/></svg>Installed base</a><a class="mflink" href="chapters/certified.html" style="--m:var(--ch-certified)"><svg viewBox="0 0 12 12" aria-hidden="true"><circle cx="6" cy="4.8" r="3.9" fill="none" stroke="currentColor" stroke-width="1.4"/><path d="m4.1 4.9 1.4 1.4 2.5-2.6" fill="none" stroke="currentColor" stroke-width="1.3"/><path d="M3.6 8.2 2.6 11.6l2-.8 1 1.4.4-3M8.4 8.2l1 3.4-2-.8-1 1.4" fill="none" stroke="currentColor" stroke-width="1.1"/></svg>Certified pair</a><a class="mflink" href="chapters/capital.html" style="--m:var(--ch-capital)"><svg viewBox="0 0 12 12" aria-hidden="true"><path d="M2.4 1v9.6a1 1 0 0 0 1 1h5.2a1 1 0 0 0 1-1V1" fill="none" stroke="currentColor" stroke-width="1.4"/><path d="M3.1 6.2h5.8v4.6H3.1z" fill="currentColor"/></svg>Capital</a><a class="mflink" href="chapters/plan.html" style="--m:var(--ch-plan)"><svg viewBox="0 0 12 12" aria-hidden="true"><path d="M1 6h10" stroke="currentColor" stroke-width="1.4"/><circle cx="2.6" cy="6" r="1.8" fill="currentColor"/><circle cx="6" cy="6" r="1.8" fill="currentColor"/><path d="m9.4 3.6 2.2 2.4-2.2 2.4-2.2-2.4z" fill="currentColor"/></svg>The plan</a></div></div></nav><script>{const s=document.getElementById("mflinks"),a=s&&s.querySelector("[aria-current]");if(a&&s.scrollWidth>s.clientWidth)s.scrollLeft=a.offsetLeft-(s.clientWidth-a.offsetWidth)/2}</script><!-- /mf:nav -->
+
+<header class="band field">
+<div class="wrap split" style="align-items:end">
+<div><p class="kicker">Graph deep dives</p><h1>Twelve exhibits, read closely</h1></div>
+<p class="lede" style="margin:0">Each chart from the report, redrawn at full size from the research notes by the code that drew the originals. Hover a mark for its value. Beside each: what it shows, how to read it, what it leaves out, its source, and the figures themselves.</p>
+</div>
+</header>
+<nav class="exrow" aria-label="Exhibits"><a href="#e1">E1 Revenue</a><a href="#e2">E2 Goodwill</a><a href="#e3">E3 Makers' result</a><a href="#e4">E4 Size</a><a href="#e5">E5 Deal prices</a><a href="#e6">E6 Share price</a><a href="#e7">E7 Cash</a><a href="#e8">E8 Shipments</a><a href="#e9">E9 Systems, consumables</a><a href="#e10">E10 Industry</a><a href="#e11">E11 Plan</a><a href="#e12">E12 Canvas</a></nav>
+
+<main class="band" style="padding-top:0"><div class="wrap">
+
+<section class="ex" id="e1"><div><p class="no">Exhibit E1 · report section 6.1</p><h2>Revenue peaked at $750.1M in 2014, and the company has lost money every year since 2013</h2>
+<div class="fig tall" data-ex="E1"></div></div>
+<div class="notes"><h3>What it shows</h3><p>Stratasys revenue and net income from 2010 to 2025, in US$ millions as first reported. Revenue rose from $117.8M to $750.1M in 2014 as the Objet merger and MakerBot came in, then fell to $551.1M in 2025.</p>
+<h3>How to read it</h3><p>The two panels share the years. Red marks a loss. The two deep bars, 2015's loss of $1,372.8M and 2020's of $443.7M, are mostly goodwill written off, which E2 shows on its own.</p>
+<h3>What it leaves out</h3><p>2010 and 2011 are Stratasys, Inc. before the merger. Stratasys reports no revenue by product line or by where a product came from, so nothing here separates what was bought from what was built: the reason section 7's Test A could not be traced.</p>
+<p class="src">Source: Stratasys Ltd., annual reports on Form 20-F for fiscal 2012 to 2025, U.S. Securities and Exchange Commission, as tagged in SEC structured data, accessed November 11, 2026.</p>
+<details><summary>The figures</summary><div class="tbl" data-tbl="E1"></div></details></div></section>
+
+<section class="ex" id="e2"><div><p class="no">Exhibit E2 · report section 7</p><h2>Most of the goodwill Stratasys paid for was written off: $1,431M in three years</h2>
+<div class="key"><span><i style="--c:var(--hue)"></i>Goodwill at year end</span><span><i class="o" style="--c:var(--neg)"></i>Written off in that year</span></div>
+<div class="fig" data-ex="E2"></div></div>
+<div class="notes"><h3>What it shows</h3><p>Goodwill on the balance sheet at each year end from 2011 to 2025, with the amount written off in 2014 ($102.5M), 2015 ($942.4M) and 2020 ($386.2M) hatched above that year's bar.</p>
+<h3>How to read it</h3><p>Goodwill is what an acquirer paid above the value of the assets it bought. Bar and hatch together are roughly what was carried before the year's write-off. The 2012 jump is the Objet merger; 2013 adds MakerBot; by 2015 most of it is gone.</p>
+<h3>What it leaves out</h3><p>Additions and currency moves within a year, and which deal each charge belongs to: several of the charges fell on reporting units that mixed deals, which is why section 7 counts some failures "on the unit".</p>
+<p class="src">Source: Stratasys Ltd., annual reports on Form 20-F for fiscal 2012 to 2025 (2011: Stratasys, Inc., as presented in the fiscal 2012 report), accessed November 11, 2026.</p>
+<details><summary>The figures</summary><div class="tbl" data-tbl="E2"></div></details></div></section>
+
+<section class="ex" id="e3"><div><p class="no">Exhibit E3 · report section 5.4</p><h2>Added together, the listed printer makers have made an operating loss every year since 2014</h2>
+<div class="fig" data-ex="E3"></div></div>
+<div class="notes"><h3>What it shows</h3><p>The operating income or loss of Stratasys, 3D Systems, ExOne, Desktop Metal, Markforged, Velo3D and Nano Dimension, summed over the makers reporting in each year. They earned an operating profit only from 2010 to 2013, at most 14.6% of revenue in 2011, below the 15.86% average of the US Machinery sector the report uses as its benchmark.</p>
+<h3>How to read it</h3><p>The row under the bars says how many makers are in each year's sum: two in 2010, six at the most, four by 2025. The worst year, 2015, holds Stratasys's $942.4M goodwill write-off; 2022 holds Desktop Metal's first, $498.8M.</p>
+<h3>What it leaves out</h3><p>The set changes from year to year, and the makers that dropped out were not the best performers. The private rivals, EOS, Carbon, Bambu Lab and Formlabs, publish no audited accounts, so the profitable builders of chapter two are not in it.</p>
+<p class="src">Source: annual reports on Forms 10-K and 20-F of the seven makers, fiscal 2010 to 2025, as tagged in SEC structured data, accessed November 11, 2026; sums by the author.</p>
+<details><summary>The figures</summary><div class="tbl" data-tbl="E3"></div></details></div></section>
+
+<section class="ex" id="e4"><div><p class="no">Exhibit E4 · report section 5.3</p><h2>HP, GE Aerospace and Align each outspend the four listed makers put together</h2>
+<div data-ex="E4" style="--c1:var(--ink3)"></div></div>
+<div class="notes"><h3>What it shows</h3><p>Fiscal 2025 revenue and research spending for three large companies that buy from, print for themselves or compete with the makers, against Stratasys, 3D Systems, Velo3D and Nano Dimension added together: $1,086.4M of revenue and $183.1M of R&amp;D.</p>
+<h3>How to read it</h3><p>Each panel has its own scale. The makers' bar is red. Align alone spent twice as much on R&amp;D as the four makers; it prints the molds for its aligners and now prints its first device directly.</p>
+<h3>What it leaves out</h3><p>These are whole-company figures, not spending on 3D printing, which none of the three reports. HP's year ended on 31 October 2025.</p>
+<p class="src">Source: fiscal 2025 annual reports of HP Inc., General Electric Company (GE Aerospace), Align Technology, Stratasys, 3D Systems, Velo3D and Nano Dimension, accessed November 11, 2026; sums by the author.</p>
+<details><summary>The figures</summary><div class="tbl" data-tbl="E4"></div></details></div></section>
+
+<section class="ex" id="e5"><div><p class="no">Exhibit E5 · report section 7</p><h2>MakerBot cost 31 times its revenue; the 2024 deals went for little more than once</h2>
+<div data-ex="E5"></div></div>
+<div class="notes"><h3>What it shows</h3><p>The price paid or agreed in nine additive manufacturing deals, divided by the target's last full fiscal year of revenue before the deal was announced. Grey marks the one never completed, Stratasys and Desktop Metal in 2023.</p>
+<h3>How to read it</h3><p>The multiples fall with time: from 11.1 for Objet and 31.3 for MakerBot to 1.2 and 1.4 when Nano Dimension bought Desktop Metal and Markforged. The first charge on each closed deal is in the five-year test in <a href="chapters/deals.html">the deal record</a>.</p>
+<h3>What it leaves out</h3><p>MakerBot is 13.0 on its twelve months to June 2013 instead of its 2012 revenue; ExOne is on its twelve months to June 2021; SLM Solutions is in euros. Most prices were paid in shares. Stratasys's 2026 deal for Markforged is left out: no like-for-like revenue is public.</p>
+<p class="src">Source: filings and releases of the acquirers and targets named, cited in the report's references; multiples computed by the author.</p>
+<details><summary>The figures</summary><div class="tbl" data-tbl="E5"></div></details></div></section>
+
+<section class="ex" id="e6"><div><p class="no">Exhibit E6 · report section 6.2</p><h2>The share price fell from $134.70 at the end of 2013 to $8.68 at the end of 2025</h2>
+<div class="fig" data-ex="E6"></div></div>
+<div class="notes"><h3>What it shows</h3><p>Stratasys's closing share price on the last trading day of each year, 2012 to 2025. The company's market value went from about $6.6 billion at the end of 2013 to $577.8 million on 10 November 2026.</p>
+<h3>How to read it</h3><p>Filled points are Nasdaq's own closes, from 2016 on. Hollow points, 2012 to 2015, are from a secondary series that matches the high and low tables in the 20-F.</p>
+<h3>What it leaves out</h3><p>Share issues, and the 2026 closes: $8.31 on 30 September and $6.56 on 10 November, the prices the repurchase benchmark is worked at.</p>
+<p class="src">Source: Nasdaq, Inc., historical data for Stratasys Ltd. (SSYS); closes for 2012 to 2015 from Yahoo Finance; both accessed November 11, 2026.</p>
+<details><summary>The figures</summary><div class="tbl" data-tbl="E6"></div></details></div></section>
+
+<section class="ex" id="e7"><div><p class="no">Exhibit E7 · report section 6.5</p><h2>Cash fell from $502.2M to $150.7M in three years, and an investor refilled it</h2>
+<div class="fig" data-ex="E7"></div></div>
+<div class="notes"><h3>What it shows</h3><p>Cash and short-term bank deposits at each year end from 2021, then at 30 June and 30 September 2026. The 2025 rise is the $119.3M of net proceeds from Fortissimo's investment, bought at $10.30 a share.</p>
+<h3>How to read it</h3><p>The dashed line is the about $95M the plan keeps in hand: one worst year of operating cash outflow plus a year of capital spending. Only what is left above it over three years, after operations, counts as free capital: $31.5M to $46.5M in the base case. The gap between the line and the last bar is not free capital.</p>
+<h3>What it leaves out</h3><p>Debt, of which there is none. 2021 and 2024 are sums of the cash and deposit lines. Markforged's $42.5M purchase price was never paid: the deal was called off on 11 November 2026.</p>
+<p class="src">Source: Stratasys Ltd., results releases on Form 6-K for fiscal 2021 to 2025 and the second and third quarters of 2026, accessed November 10 and 12, 2026.</p>
+<details><summary>The figures</summary><div class="tbl" data-tbl="E7"></div></details></div></section>
+
+<section class="ex" id="e8"><div><p class="no">Exhibit E8 · report section 5.1</p><h2>Entry-level printer shipments rose 26% in 2025 while every higher price class fell</h2>
+<div data-ex="E8"></div></div>
+<div class="notes"><h3>What it shows</h3><p>The change in printers shipped worldwide in 2025 against 2024, by price class, on CONTEXT's estimates. Over 90% of entry-level printers came from Chinese vendors.</p>
+<h3>How to read it</h3><p>The professional class, where Formlabs leads, fell 15%. Industrial printers, Stratasys's ground, fell 3% for the year, though industrial shipments then rose 18% in the first quarter of 2026.</p>
+<h3>What it leaves out</h3><p>Units, not value: an industrial printer costs at least forty times an entry-level one. Polymer and metal are mixed here; industrial metal shipments fell 4% in 2025 while polymer rose 1%.</p>
+<p class="src">Source: CONTEXT, quarterly 3D printer market release for the fourth quarter of 2025, accessed November 10, 2026.</p>
+<details><summary>The figures</summary><div class="tbl" data-tbl="E8"></div></details></div></section>
+
+<section class="ex" id="e9"><div><p class="no">Exhibit E9 · report section 6.1</p><h2>Systems revenue fell by almost a third in two years while consumables held</h2>
+<div class="key"><span><i style="--c:var(--ink3)"></i>Systems (printers)</span><span><i style="--c:var(--hue)"></i>Consumables (materials)</span></div>
+<div class="fig" data-ex="E9"></div></div>
+<div class="notes"><h3>What it shows</h3><p>Revenue from printers and from the materials they use, 2023 to 2025. Systems went from $187.6M to $131.6M; consumables stayed between $246.1M and $251.6M.</p>
+<h3>How to read it</h3><p>This is the razor-and-blade model working: the installed base keeps buying materials when new placements fall. It is also the slow risk, because a shrinking flow of new printers will over time shrink the base materials depend on.</p>
+<h3>What it leaves out</h3><p>Services revenue. Stratasys reports these lines by region only, so each figure is the three regions added together. Consumables per printer are not disclosed.</p>
+<p class="src">Source: Stratasys Ltd., annual report on Form 20-F for fiscal 2025, revenue by region and type (Note 4), accessed November 11, 2026; regions added by the author.</p>
+<details><summary>The figures</summary><div class="tbl" data-tbl="E9"></div></details></div></section>
+
+<section class="ex" id="e10"><div><p class="no">Exhibit E10 · report section 5.1</p><h2>The industry kept growing, more slowly: $24.2B in 2025, up 10.9%</h2>
+<div class="fig tall" data-ex="E10"></div></div>
+<div class="notes"><h3>What it shows</h3><p>Worldwide additive manufacturing revenue and its growth on the year, 2015 to 2025, as Wohlers' releases state them. Growth slowed from 25.9% in 2015 to 9.1% in 2024, then picked up to 10.9%.</p>
+<h3>How to read it</h3><p>Dashed outlines are years with no dollar total published; gaps in the growth line are years with no growth figure. Services were 48% of 2025 revenue, systems 26%, materials 20% and software 6%.</p>
+<h3>What it leaves out</h3><p>Later editions widened their coverage, so the series is not strictly like for like. Only figures a Wohlers release states are drawn; the full report was not obtained.</p>
+<p class="src">Source: Wohlers Associates, powered by ASTM International, Wohlers Report press releases, 2016 to 2026 editions, accessed November 10 and 11, 2026.</p>
+<details><summary>The figures</summary><div class="tbl" data-tbl="E10"></div></details></div></section>
+
+<section class="ex" id="e11"><div><p class="no">Exhibit E11 · report section 11</p><h2>Qualification starts in three waves, each planned from its nine-month minimum</h2>
+<div data-ex="E11"></div></div>
+<div class="notes"><h3>What it shows</h3><p>The action plan's milestones from January 2027 to September 2029: five initiatives with their cash caps, and two stage gates at which a program with no credible path above 11% hands its money back.</p>
+<h3>How to read it</h3><p>Solid bars run to a qualification's earliest finish, nine months after it starts; pale bars are time it may run on, to 48 months or longer. Waves of 2 or 3 start one per gate, so a slow first wave delays nothing already committed.</p>
+<h3>What it leaves out</h3><p>This is a plan, not data: the author's choices. The 9 to 48 months come from the Steel Founders' Society's per-plant figures for qualifying castings, carried over to printing by the author's assumption.</p>
+<p class="src">Source: the author's action plan (report section 11); qualification times from Monroe 2024.</p></div></section>
+
+<section class="ex" id="e12"><div><p class="no">Exhibit E12 · report section 8</p><h2>Under the plan, Stratasys stands furthest from its rivals on certified pairs and packages</h2>
+<div class="key"><span><i style="--c:var(--ink)"></i>Stratasys today</span><span><i style="--c:var(--hue)"></i>Stratasys under the plan</span><span><i class="o" style="--c:var(--ink3)"></i>Hollow: a judgment</span><span>1 = buyers get little of the factor, 5 = a lot</span></div>
+<div class="fig tall" data-ex="E12"></div></div>
+<div class="notes"><h3>What it shows</h3><p>Eleven factors rated 1 to 5 for Stratasys today, under the plan, and five rivals. The plan moves four factors: certified pairs to 5, application expertise to 5, R&amp;D scale to 3, and certified application packages, a factor it creates, to 4.</p>
+<h3>How to read it</h3><p>Pick a rival to set it against both Stratasys lines. On certified pairs no rival rates above 2, and on certified packages none above 1, three points behind the plan: a lead matched only by technology breadth.</p>
+<h3>What it leaves out</h3><p>Most rival ratings are judgments, drawn hollow, where no comparable data exists across players. HP's R&amp;D is company-wide. The ratings were developed by the author with Claude.</p>
+<p class="src">Source: the report's section 8 ratings, on the evidence cited there; framework, Kim and Mauborgne 2004.</p>
+<details><summary>The figures</summary><div class="tbl" data-tbl="E12"></div></details></div></section>
+
+</div></main>
+
+<!-- mf:foot --><footer class="mffoot band"><div class="wrap"><nav aria-label="Site"><a href="index.html">Home</a> <a href="report.html">Full report</a> <a href="exhibits.html">Exhibits</a> <a href="report.html#references">References</a> <a href="report.html#appendix-b">AI-use citations</a></nav><p><b>Materials First</b> is a Quantic Executive MBA capstone strategy report by Travis Neal, submitted on 15 November 2026, with data to close of business on 11 November 2026. It is an academic analysis of public filings and other cited sources: it is not investment advice, and it is not affiliated with or endorsed by Stratasys Ltd. or any other company named.</p><p>Every chart on this site is redrawn from the research notes behind the report, by the same code that drew its exhibits. The report was written with Claude (Anthropic); each use is cited in Appendix B, and each section says how it was written.</p></div></footer><!-- /mf:foot -->
+<script src="assets/notes-data.js"></script>
+<script src="assets/charts.js"></script>
+<script>
+{
+const D = window.MF_NOTES, {num, esc} = window.MFCharts;
+const t = (head, rows, numeric) => `<table><thead><tr>${head.map((h, j) => `<th${numeric[j] ? ' class="num"' : ""}>${esc(h)}</th>`).join("")}</tr></thead><tbody>` +
+  rows.map(r => `<tr>${r.map((c, j) => `<td${numeric[j] ? ' class="num"' : ""}>${esc(c)}</td>`).join("")}</tr>`).join("") + `</tbody></table>`;
+const f = v => v == null ? "—" : num(v);
+const S = D.size;
+const T = {
+  E1: () => t(["Year", "Revenue, $M", "Net income, $M"], D.long_run.map(r => [r.year, f(r.revenue), f(r.net)]), [0, 1, 1]),
+  E2: () => t(["Year", "Goodwill, $M", "Written off, $M"], D.long_run.filter(r => r.goodwill != null).map(r => [r.year, f(r.goodwill), f(r.impaired)]), [0, 1, 1]),
+  E3: () => t(["Year", "Makers", "Revenue, $M", "Operating result, $M"], D.makers.map(r => [r.year, r.makers, f(r.revenue), f(r.operating)]), [0, 1, 1, 1]),
+  E4: () => t(["Company", "Revenue, $M", "R&D, $M"], Object.entries(S).map(([k, v]) => [k, f(v[0]), f(v[1])]), [0, 1, 1]),
+  E5: () => t(["Deal", "Price ÷ revenue"], D.deals.map(([k, v, done]) => [k, num(v) + (done ? "" : " (not completed)")]), [0, 1]),
+  E6: () => t(["Year", "Close, $", "Series"], D.prices.map(r => [r[0], r[1].toFixed(2), r[2] === "PRIMARY" ? "Nasdaq" : "Secondary"]), [0, 1, 0]),
+  E7: () => t(["At", "Cash and deposits, $M"], D.cash.map(([k, v]) => [k, f(v)]), [0, 1]),
+  E8: () => t(["Price class", "Change in units, 2025"], D.shipments.map(([k, v]) => [k, (v > 0 ? "+" : "−") + Math.abs(v) + "%"]), [0, 1]),
+  E9: () => t(["Year", "Systems, $M", "Consumables, $M"], ["2023", "2024", "2025"].map(y => [y, f(D.sys_cons.systems[y]), f(D.sys_cons.consumables[y])]), [0, 1, 1]),
+  E10: () => t(["Year", "Revenue, $bn", "Growth"], D.industry.map(([y, v, g]) => [y, v == null ? "—" : v.toFixed(1), g == null ? "—" : g + "%"]), [0, 1, 1]),
+  E12: () => t(["Factor", ...D.canvas.players], D.canvas.factors.map((fct, i) => [fct, ...D.canvas.ratings[i].map(([v, j]) => v + (j ? " J" : ""))]), [0, 1, 1, 1, 1, 1, 1])
+};
+document.querySelectorAll("[data-tbl]").forEach(el => { const fn = T[el.dataset.tbl]; if (fn) el.innerHTML = fn(); });
+}
+</script>
+</body>
+</html>

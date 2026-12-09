@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Deal record, Materials First</title>
+<meta name="claude:search" content="A deep-dive chapter on mergers and acquisitions in 3D printing from a Stratasys strategy report: a five-year test of ten deals drawn as a timeline from closing to first write-off, goodwill written off, prices paid, what the businesses fetched when sold, MakerBot from purchase to zero, and builders against buyers. Set like a ledger in red and black.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Barlow+Condensed:wght@700;800&family=Source+Serif+4:opsz,wght@8..60,600;8..60,700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/site.css">
+<style>
+.head{display:grid;grid-template-columns:minmax(0,6fr) minmax(0,5fr);gap:16px clamp(24px,4vw,56px);align-items:end;margin-bottom:clamp(20px,3vw,34px)}
+.head .lede{margin:0}
+.testbox{background:var(--bg);border-radius:12px;padding:clamp(16px,2.4vw,28px)}
+.legend{display:flex;flex-wrap:wrap;gap:6px 20px;font-size:14px;color:var(--ink2);margin:14px 0 0}
+.legend i{display:inline-block;vertical-align:-3px;margin-right:7px}
+.legend .x{width:14px;height:14px;border-radius:50%;background:var(--neg)}
+.legend .d{width:0;height:16px;border-left:2px dashed var(--ink)}
+.legend .r{width:22px;height:12px;background:repeating-linear-gradient(45deg,var(--hue) 0 2px,transparent 2px 5px)}
+.cents{font:700 clamp(64px,9vw,120px)/.9 "Source Serif 4",Georgia,serif;color:var(--neg);letter-spacing:-.03em;margin:0 0 6px}
+@media(max-width:900px){.head{grid-template-columns:minmax(0,1fr)}}
+</style>
+</head>
+<body data-ch="deals">
+<!-- mf:nav --><nav class="mfbar" data-ch="deals" aria-label="Materials First"><div class="mfin"><a class="mfhome" href="../index.html"><svg viewBox="0 0 18 22" aria-hidden="true"><path d="M7.5 0h3v4h-3z" fill="currentColor" opacity=".55"/><path d="M2 4h14v7H2z" fill="currentColor"/><path d="M5.5 11h7l-2.4 4.6H7.9z" fill="currentColor"/><path d="M1 19.5h16" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg><span class="mfword">Materials First</span></a><div class="mflinks" id="mflinks"><a class="mflink" href="../report.html" style="--m:var(--ch-report)"><svg viewBox="0 0 12 12" aria-hidden="true"><path d="M2 1h5.5L10 3.5V11H2z" fill="none" stroke="currentColor" stroke-width="1.3"/><path d="M4 5.5h4M4 7.5h4M4 9.5h2.5" stroke="currentColor" stroke-width="1.1"/></svg>Full report</a><a class="mflink" href="../exhibits.html" style="--m:var(--ch-exhibits)"><svg viewBox="0 0 12 12" aria-hidden="true"><path d="M1 11.4h10" stroke="currentColor" stroke-width="1.2"/><path d="M2 6h2v5H2zM5 2.5h2V11H5zM8 7.5h2V11H8z" fill="currentColor"/></svg>Exhibits</a><span class="mfsep" aria-hidden="true"></span><a class="mflink" href="../chapters/industry.html" style="--m:var(--ch-industry)"><svg viewBox="0 0 12 12" aria-hidden="true"><path d="M1 10h10v2H1zM2.5 7h7v2h-7zM4 4h4v2H4zM5.2 1h1.6v2H5.2z" fill="currentColor"/></svg>Industry</a><a class="mflink" href="../chapters/deals.html" style="--m:var(--ch-deals)" aria-current="page"><svg viewBox="0 0 12 12" aria-hidden="true"><circle cx="6" cy="6" r="4.8" fill="none" stroke="currentColor" stroke-width="1.4"/><path d="M6.6 1.4 5 5.4l2.1 1L5.6 10.6" fill="none" stroke="currentColor" stroke-width="1.3"/></svg>Deal record</a><a class="mflink" href="../chapters/consumables.html" style="--m:var(--ch-consumables)"><svg viewBox="0 0 12 12" aria-hidden="true"><path d="M6 .8S2.2 5.5 2.2 8a3.8 3.8 0 0 0 7.6 0C9.8 5.5 6 .8 6 .8z" fill="currentColor"/></svg>Installed base</a><a class="mflink" href="../chapters/certified.html" style="--m:var(--ch-certified)"><svg viewBox="0 0 12 12" aria-hidden="true"><circle cx="6" cy="4.8" r="3.9" fill="none" stroke="currentColor" stroke-width="1.4"/><path d="m4.1 4.9 1.4 1.4 2.5-2.6" fill="none" stroke="currentColor" stroke-width="1.3"/><path d="M3.6 8.2 2.6 11.6l2-.8 1 1.4.4-3M8.4 8.2l1 3.4-2-.8-1 1.4" fill="none" stroke="currentColor" stroke-width="1.1"/></svg>Certified pair</a><a class="mflink" href="../chapters/capital.html" style="--m:var(--ch-capital)"><svg viewBox="0 0 12 12" aria-hidden="true"><path d="M2.4 1v9.6a1 1 0 0 0 1 1h5.2a1 1 0 0 0 1-1V1" fill="none" stroke="currentColor" stroke-width="1.4"/><path d="M3.1 6.2h5.8v4.6H3.1z" fill="currentColor"/></svg>Capital</a><a class="mflink" href="../chapters/plan.html" style="--m:var(--ch-plan)"><svg viewBox="0 0 12 12" aria-hidden="true"><path d="M1 6h10" stroke="currentColor" stroke-width="1.4"/><circle cx="2.6" cy="6" r="1.8" fill="currentColor"/><circle cx="6" cy="6" r="1.8" fill="currentColor"/><path d="m9.4 3.6 2.2 2.4-2.2 2.4-2.2-2.4z" fill="currentColor"/></svg>The plan</a></div></div></nav><script>{const s=document.getElementById("mflinks"),a=s&&s.querySelector("[aria-current]");if(a&&s.scrollWidth>s.clientWidth)s.scrollLeft=a.offsetLeft-(s.clientWidth-a.offsetWidth)/2}</script><!-- /mf:nav -->
+
+<header class="band field">
+<div class="wrap">
+<div class="head">
+<div><p class="kicker">Deep dive · from <a href="../report.html#s7">section 7, what past capital deployment returned</a></p>
+<h1>Buying growth failed the test</h1></div>
+<p class="lede">One test, set before the figures were gathered: no goodwill write-off within five years of closing. A write-off is the buyer's own admission, in audited accounts, that a business is worth less than it paid. Of ten closed deals traced, nine failed and none passed.</p>
+</div>
+<div class="testbox">
+<div data-ex="deals5"></div>
+<div class="legend"><span><i class="x"></i>First goodwill charge</span><span><i class="r"></i>Range, where the date of the charge is a span</span><span><i class="d"></i>Five years from closing</span></div>
+</div>
+<div class="figs">
+<div class="bad"><b>$1,431M</b><span>of goodwill Stratasys wrote off in 2014, 2015 and 2020</span></div>
+<div><b>7 of 9</b><span>first charges came within about a year and a half of closing</span></div>
+<div class="bad"><b>17¢</b><span>at most, per dollar paid, for a printing business sold since 2021</span></div>
+<div><b>$530.5M</b><span>put into MakerBot and then Ultimaker; nothing had come back by 2025</span></div>
+</div>
+</div>
+</header>
+
+<section class="band">
+<div class="wrap split">
+<div>
+<h2>Why so many failed so fast</h2>
+<div class="prose">
+<p>In the reading the author chose, the market re-priced the listed makers as a group, and Stratasys had paid prices near the peak. Objet's price sat $510.3M to $613.3M above the board banker's own model. MakerBot's first charges, $252.9M in 2014 and 2015, were put down to its own results.</p>
+<p>The deals were sold on quick returns. Objet and Solid Concepts were to add to earnings within 12 months, MakerBot by the end of 2014, and the doubts on price and integration were on record when they were announced.</p>
+<p>Two limits keep the test honest. A write-off can come from a fall in market prices across a whole group, not only from the business itself. And passing shows only that no write-off was taken, not that a deal earned more than its cost. Four of the failures are charges on a reporting unit; counting charges on the deal alone, five fail and still none passes.</p>
+</div>
+</div>
+<div>
+<div class="key"><span><i style="--c:var(--hue)"></i>Goodwill at year end</span><span><i class="o" style="--c:var(--neg)"></i>Written off in the year</span></div>
+<div class="fig" data-ex="E2"></div>
+<p class="src">Stratasys goodwill, US$ millions. Source: annual reports on Form 20-F. <a href="../exhibits.html#e2">Exhibit E2</a></p>
+</div>
+</div>
+</section>
+
+<section class="band tinted">
+<div class="wrap split">
+<div>
+<h2>The prices paid fell from 31 times revenue to about once</h2>
+<div class="prose">
+<p>MakerBot's 2012 revenue was $15.7M. Stratasys recorded the deal at $493.7M, about 31 times that. A decade later, Nano Dimension bought Desktop Metal and Markforged for 1.2 and 1.4 times revenue, and still wrote down both within a year.</p>
+<p>A low price did not save a deal any more than a high one sank it. Desktop Metal went into Chapter 11 within four months of Nano Dimension's purchase.</p>
+</div>
+</div>
+<div><div data-ex="E5"></div><p class="src">Price paid or agreed ÷ the target's last full-year revenue; years are announcements; grey was never completed. <a href="../exhibits.html#e5">Exhibit E5</a></p></div>
+</div>
+</section>
+
+<section class="band">
+<div class="wrap split">
+<div>
+<p class="cents">17¢</p>
+<h2>What the businesses fetched when they were sold</h2>
+<div class="prose">
+<p>Every printing business in the trace that changed hands from 2021 on went for 17 cents or less on the dollar paid for it, valued at closing; most got back between 1 and 11 cents. Only businesses next to printing, simulation and design software, sold for more than they cost, and not all of them.</p>
+<p>Two cautions sit beside every bar. Prices paid were mostly in shares at the buyer's price on the day, while exits were mostly cash. And several assets were sold in bundles, so each ratio sets the bundle's price against the purchase price of the bought part only, which flatters the recovery.</p>
+</div>
+</div>
+<div><div data-ex="exits"></div><p class="src">Cents back per dollar paid, as recorded. Bars are capped at 100¢; Simbionix and Geomagic went for 2.51 and 2.27 times. Source: research note 04, section 12b, from company filings and court records; ratios computed in the notes.</p></div>
+</div>
+</section>
+
+<section class="band field">
+<div class="wrap split">
+<div>
+<h2>MakerBot, from $493.7M to nothing</h2>
+<div class="prose">
+<p>Stratasys announced the merger in June 2013 at an initial value of $403M plus earn-outs of up to $201M, recorded it at $493.7M, and said it would add to non-GAAP earnings per share by the end of 2014. Its goodwill was first written down in the fourth quarter of 2014, the very period by which the deal was to add to earnings.</p>
+<p>In 2022 MakerBot was merged into Ultimaker. Stratasys's stake was recognized at $105.6M, written down in each of 2023, 2024 and 2025, and carried at $0 at the end of 2025. Most of the 2013 price was paid in shares, so the cost fell on shareholders rather than on cash.</p>
+</div>
+</div>
+<div><div data-ex="makerbot"></div><p class="src">Source: Stratasys Ltd. 20-F filings, 2014 to 2026; research note 04, section 10. The $49.8M is derived: the filing gives the stake's total, not its cash part.</p></div>
+</div>
+</section>
+
+<section class="band" id="builders">
+<div class="wrap">
+<div class="two" style="align-items:end"><h2>Builders against buyers: the test that passed</h2>
+<p class="lede" style="margin:0 0 14px">Organic passes if makers that grew mainly by building their own products show both faster growth and better profitability than makers that grew mainly by buying. They did.</p></div>
+<div class="tbl"><table class="stack">
+<thead><tr><th>Company</th><th>How it grew</th><th>Revenue growth</th><th>Profitability</th></tr></thead>
+<tbody>
+<tr><td>Creality</td><td>Built</td><td>+39.8%, +21.5%, +36.7% (2023 to 2025, audited)</td><td>Profit of RMB 128.5M (2023) and RMB 88.7M (2024); a 2025 loss after a RMB 240.3M pre-listing charge, adjusted profit RMB 92.4M; a loss of RMB 59.1M in the first half of 2026</td></tr>
+<tr><td>Bambu Lab</td><td>Built</td><td>RMB 5.5 to 6.0bn (2024, estimate) to above RMB 10bn (2025, company-confirmed)</td><td>Net profit close to RMB 2bn in 2024 (broker estimate)</td></tr>
+<tr><td>Formlabs</td><td>Built</td><td>Revenue above $250M in 2025 (company, unaudited)</td><td>Profitable for over two years; free cash flow margin above 10% (company)</td></tr>
+<tr><td>Desktop Metal</td><td>Bought, 2021</td><td>+582.5% (2021) and +86.0% (2022) with the deals; −9.2% (2023)</td><td>Operating loss every year reported (−170% to −558% of revenue); Chapter 11 in 2025</td></tr>
+<tr><td>Nano Dimension</td><td>Bought, 2025</td><td>+2.6% (2024); +77.3% (2025) with the deals</td><td>Operating loss every year reported (−137% of revenue in 2025)</td></tr>
+<tr><td>Markforged</td><td>Bought two companies, 2022</td><td>−7.1% (2023), −9.3% (2024)</td><td>Operating loss every year reported (−25% to −119% of revenue)</td></tr>
+<tr><td>Stratasys, 2013 to 2015</td><td>Bought Objet, MakerBot, Solid Concepts</td><td>+125.0% and +54.9% with the deals; −7.2% (2015)</td><td>Operating loss each year (−6.0%, −19.8%, −197.3% of revenue)</td></tr>
+</tbody></table></div>
+<p class="src">Sources: Creality's audited filings; press and broker reports for Bambu Lab; Formlabs' own figures; company filings as tagged in SEC structured data; ratios computed by the author (report section 7).</p>
+<div class="two" style="margin-top:24px">
+<div class="prose"><h3>The test that could not be traced</h3>
+<p>Test A asked what each kind of spending still produces at Stratasys itself. Stratasys spent $1,224.2M on R&amp;D from 2010 to 2025 and wrote off $1,431M of acquisition goodwill, but it reports no revenue by product line or by where a product came from. PolyJet came with Objet and still sells; the aerospace qualification of ULTEM 9085 was organic work and still sells. Neither can be sized, so Test A fails for want of evidence.</p>
+<p>Before its large deals, in 2010 and 2011, Stratasys earned operating margins of 11.4% and 18.6%, and revenue grew 32.3% in 2011. It has made an operating loss in every year since 2013.</p></div>
+<div class="prose"><h3>Three cautions, and the verdict</h3>
+<p>Formlabs' and Bambu Lab's figures are not audited. The three builders sell mostly lower-priced printers, where shipments grew fastest. And the sample favors survivors: ExOne and Velo3D also built their own industrial printers and made an operating loss in every year reported.</p>
+<p><strong>Building is no guarantee of profit; buying, in this record, did not produce one.</strong> One test passes and one cannot be traced, so the evidence gives partial support to organic investment, and stronger support to "not acquisition". That is why the plan stages its organic spending against an 11% hurdle instead of assuming it will earn its cost. <a href="../chapters/capital.html">How the plan sets the hurdle</a></p></div>
+</div>
+</div>
+</section>
+
+<!-- mf:foot --><footer class="mffoot band"><div class="wrap"><nav aria-label="Site"><a href="../index.html">Home</a> <a href="../report.html">Full report</a> <a href="../exhibits.html">Exhibits</a> <a href="../report.html#references">References</a> <a href="../report.html#appendix-b">AI-use citations</a></nav><p><b>Materials First</b> is a Quantic Executive MBA capstone strategy report by Travis Neal, submitted on 15 November 2026, with data to close of business on 11 November 2026. It is an academic analysis of public filings and other cited sources: it is not investment advice, and it is not affiliated with or endorsed by Stratasys Ltd. or any other company named.</p><p>Every chart on this site is redrawn from the research notes behind the report, by the same code that drew its exhibits. The report was written with Claude (Anthropic); each use is cited in Appendix B, and each section says how it was written.</p></div></footer><!-- /mf:foot -->
+<script src="../assets/notes-data.js"></script>
+<script src="../assets/charts.js"></script>
+</body>
+</html>

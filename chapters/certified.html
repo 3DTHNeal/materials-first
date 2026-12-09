@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Certified pair, Materials First</title>
+<meta name="claude:search" content="A deep-dive chapter on qualified printer-and-material pairs from a Stratasys strategy report: 132 tensile test coupons showing how many test conditions other machines passed against the qualified process, a VRIO table, an interactive strategy canvas against rivals, and the eliminate-reduce-raise-create grid. Amber, like ULTEM, on white.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Barlow+Condensed:wght@700;800&family=Red+Hat+Display:wght@700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/site.css">
+<style>
+.head{display:grid;grid-template-columns:minmax(0,6fr) minmax(0,5fr);gap:16px clamp(24px,4vw,56px);align-items:end;margin-bottom:clamp(20px,3vw,32px)}
+.head .lede{margin:0}
+.plate{background:var(--bg);border-radius:12px;padding:clamp(16px,2.4vw,28px)}
+.plate .cap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:6px 20px;margin-top:16px;font-size:15px;color:var(--ink2)}
+.plate .cap b{font:800 22px/1 "Red Hat Display",sans-serif;color:var(--ink);margin-right:6px}
+.errc{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;margin-top:16px}
+.errc div{padding:16px 18px;border-radius:10px;background:var(--bg);border:1px solid var(--line)}
+.errc h3{margin:0 0 8px;font-size:20px}
+.errc p{margin:0;font-size:15px;color:var(--ink2)}
+.errc .c{background:var(--hue);border-color:var(--hue)}
+.errc .c h3,.errc .c p{color:#1b1204}
+@media(max-width:900px){.head{grid-template-columns:minmax(0,1fr)}.errc{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}}
+@media(max-width:520px){.errc{grid-template-columns:minmax(0,1fr)}}
+.vrio{display:grid;gap:clamp(16px,2vw,24px)}
+.vrio .prose{max-width:none;columns:2 340px;column-gap:clamp(24px,4vw,64px)}
+.vrio .prose p{break-inside:avoid;margin-top:0}
+.vrio h2{max-width:none}
+</style>
+</head>
+<body data-ch="certified">
+<!-- mf:nav --><nav class="mfbar" data-ch="certified" aria-label="Materials First"><div class="mfin"><a class="mfhome" href="../index.html"><svg viewBox="0 0 18 22" aria-hidden="true"><path d="M7.5 0h3v4h-3z" fill="currentColor" opacity=".55"/><path d="M2 4h14v7H2z" fill="currentColor"/><path d="M5.5 11h7l-2.4 4.6H7.9z" fill="currentColor"/><path d="M1 19.5h16" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg><span class="mfword">Materials First</span></a><div class="mflinks" id="mflinks"><a class="mflink" href="../report.html" style="--m:var(--ch-report)"><svg viewBox="0 0 12 12" aria-hidden="true"><path d="M2 1h5.5L10 3.5V11H2z" fill="none" stroke="currentColor" stroke-width="1.3"/><path d="M4 5.5h4M4 7.5h4M4 9.5h2.5" stroke="currentColor" stroke-width="1.1"/></svg>Full report</a><a class="mflink" href="../exhibits.html" style="--m:var(--ch-exhibits)"><svg viewBox="0 0 12 12" aria-hidden="true"><path d="M1 11.4h10" stroke="currentColor" stroke-width="1.2"/><path d="M2 6h2v5H2zM5 2.5h2V11H5zM8 7.5h2V11H8z" fill="currentColor"/></svg>Exhibits</a><span class="mfsep" aria-hidden="true"></span><a class="mflink" href="../chapters/industry.html" style="--m:var(--ch-industry)"><svg viewBox="0 0 12 12" aria-hidden="true"><path d="M1 10h10v2H1zM2.5 7h7v2h-7zM4 4h4v2H4zM5.2 1h1.6v2H5.2z" fill="currentColor"/></svg>Industry</a><a class="mflink" href="../chapters/deals.html" style="--m:var(--ch-deals)"><svg viewBox="0 0 12 12" aria-hidden="true"><circle cx="6" cy="6" r="4.8" fill="none" stroke="currentColor" stroke-width="1.4"/><path d="M6.6 1.4 5 5.4l2.1 1L5.6 10.6" fill="none" stroke="currentColor" stroke-width="1.3"/></svg>Deal record</a><a class="mflink" href="../chapters/consumables.html" style="--m:var(--ch-consumables)"><svg viewBox="0 0 12 12" aria-hidden="true"><path d="M6 .8S2.2 5.5 2.2 8a3.8 3.8 0 0 0 7.6 0C9.8 5.5 6 .8 6 .8z" fill="currentColor"/></svg>Installed base</a><a class="mflink" href="../chapters/certified.html" style="--m:var(--ch-certified)" aria-current="page"><svg viewBox="0 0 12 12" aria-hidden="true"><circle cx="6" cy="4.8" r="3.9" fill="none" stroke="currentColor" stroke-width="1.4"/><path d="m4.1 4.9 1.4 1.4 2.5-2.6" fill="none" stroke="currentColor" stroke-width="1.3"/><path d="M3.6 8.2 2.6 11.6l2-.8 1 1.4.4-3M8.4 8.2l1 3.4-2-.8-1 1.4" fill="none" stroke="currentColor" stroke-width="1.1"/></svg>Certified pair</a><a class="mflink" href="../chapters/capital.html" style="--m:var(--ch-capital)"><svg viewBox="0 0 12 12" aria-hidden="true"><path d="M2.4 1v9.6a1 1 0 0 0 1 1h5.2a1 1 0 0 0 1-1V1" fill="none" stroke="currentColor" stroke-width="1.4"/><path d="M3.1 6.2h5.8v4.6H3.1z" fill="currentColor"/></svg>Capital</a><a class="mflink" href="../chapters/plan.html" style="--m:var(--ch-plan)"><svg viewBox="0 0 12 12" aria-hidden="true"><path d="M1 6h10" stroke="currentColor" stroke-width="1.4"/><circle cx="2.6" cy="6" r="1.8" fill="currentColor"/><circle cx="6" cy="6" r="1.8" fill="currentColor"/><path d="m9.4 3.6 2.2 2.4-2.2 2.4-2.2-2.4z" fill="currentColor"/></svg>The plan</a></div></div></nav><script>{const s=document.getElementById("mflinks"),a=s&&s.querySelector("[aria-current]");if(a&&s.scrollWidth>s.clientWidth)s.scrollLeft=a.offsetLeft-(s.clientWidth-a.offsetWidth)/2}</script><!-- /mf:nav -->
+
+<header class="band field">
+<div class="wrap">
+<div class="head">
+<div><p class="kicker">Deep dive · from <a href="../report.html#s6-3">sections 6.3</a> and <a href="../report.html#s8">8</a></p>
+<h1>The certified pair</h1></div>
+<p class="lede">In aerospace, defense and medical work, what is qualified is the whole process: the material, the printer and the firmware it runs, together. A customer who has qualified a part on one pair cannot switch without qualifying again. That, more than any patent, is what is hard to copy.</p>
+</div>
+<div class="plate">
+<div data-ex="coupons"></div>
+<div class="cap"><span><b>96 of 132</b>test conditions passed by other machines against the qualified process, about 73%</span><span>ULTEM 9085 on a Stratasys Fortus 900mc, qualified under an FAA research program (Tomblin et al. 2024)</span></div>
+</div>
+<div class="figs">
+<div><b>Up to 5 years</b><span>and millions of dollars to qualify a new aerospace composite, as described in 2005</span></div>
+<div class="acc"><b>About 10×</b><span>cheaper to qualify against shared data, by Stratasys's own estimate</span></div>
+<div><b>Class IIa</b><span>TrueDent's upgrade from CE Class I, extending it to crowns and bridges</span></div>
+<div><b>2026–2044</b><span>when Stratasys's principal patents expire</span></div>
+</div>
+</div>
+</header>
+
+<section class="band">
+<div class="wrap vrio">
+<div>
+<h2>Patents are eroding; qualification is what holds</h2>
+<div class="prose">
+<p>A material qualified with a Stratasys printer is hard to copy only if the combination brings more value than the alternatives. That holds in two cases: when patents protect the technology, or when customers cannot run their business without the qualification.</p>
+<p>The first is weakening. Stratasys itself says some of its patents have expired and that the expiries "could reduce barriers to entry", and two of the four patents in the Bambu Lab verdict had their asserted claims found unpatentable, subject to appeal. The second is what the plan relies on.</p>
+</div>
+</div>
+<div class="tbl"><table class="stack">
+<thead><tr><th>Resource</th><th>Valuable</th><th>Rare</th><th>Hard to imitate</th><th>Organized</th><th>Outcome</th></tr></thead>
+<tbody>
+<tr><td>Materials qualified with a Stratasys printer (ULTEM 9085, per the FAA)</td><td>Yes</td><td>Yes</td><td>Yes</td><td>Partly</td><td><span class="outc s">Sustained, once organized</span></td></tr>
+<tr><td>Reseller channel (over 140)</td><td>Yes</td><td>Partly</td><td>Yes</td><td>Yes</td><td><span class="outc t">Temporary to sustained</span></td></tr>
+<tr><td>Installed base (35,000+ FDM)</td><td>Yes</td><td>Yes, in industrial</td><td>No</td><td>Yes</td><td><span class="outc t">Temporary</span></td></tr>
+<tr><td>Five polymer technologies</td><td>Yes</td><td>Yes</td><td>Partly</td><td>No</td><td><span class="outc t">Temporary, unused</span></td></tr>
+<tr><td>Balance sheet (no debt; $210.7M)</td><td>Yes</td><td>Yes, among makers</td><td>No</td><td>n/a</td><td><span class="outc t">Temporary, shrinking</span></td></tr>
+<tr><td>Open-tier materials, others' polymers</td><td>Yes</td><td>No</td><td>No</td><td>Yes</td><td><span class="outc p">Parity</span></td></tr>
+<tr><td>Software (GrabCAD)</td><td>Yes</td><td>No</td><td>No</td><td>Yes</td><td><span class="outc p">Parity</span></td></tr>
+<tr><td>Certified parts service (AS9100, ISO 13485)</td><td>Yes</td><td>No</td><td>Partly</td><td>Partly</td><td><span class="outc p">Parity</span></td></tr>
+<tr><td>Patents (about 2,700)</td><td>Partly</td><td>No</td><td>No</td><td>Yes</td><td><span class="outc e">Eroding parity</span></td></tr>
+</tbody></table>
+<p class="src">Developed by the author with Claude (report section 6.3); framework, Barney 1995.</p></div>
+</div>
+</section>
+
+<section class="band tinted">
+<div class="wrap">
+<div class="two" style="align-items:end">
+<h2>On the canvas, the plan opens a three-point lead where rivals are weakest</h2>
+<p class="lede" style="margin:0 0 14px">Eleven factors, rated 1 to 5. The plan moves four. On certified pairs no rival is rated above 2, and on a certified application package none above 1. Pick a rival to set it against both Stratasys lines.</p>
+</div>
+<div class="key"><span><i style="--c:var(--ink)"></i>Stratasys today (dashed)</span><span><i style="--c:var(--hue)"></i>Stratasys under the plan</span><span><i class="o" style="--c:var(--ink3)"></i>Hollow: the author's judgment, where no comparable data exists</span></div>
+<div class="fig tall sweep" data-ex="E12"></div>
+<p class="src">Ratings developed by the author with Claude, on evidence cited in section 8; most rival ratings are judgments, not measurements. HP's R&amp;D is company-wide. <a href="../exhibits.html#e12">Exhibit E12</a></p>
+<div class="errc">
+<div><h3>Eliminate</h3><p>Large acquisitions outside materials: metal, software, services. Competing on price at the low end.</p></div>
+<div><h3>Reduce</h3><p>Patents on existing technology as the main defense. Printer unit sales as the measure of growth.</p></div>
+<div><h3>Raise</h3><p>Qualified printer-and-material pairs; materials' share of R&amp;D; certification in aerospace, defense and dental; tracking consumables per printer.</p></div>
+<div class="c"><h3>Create</h3><p>New applications where a material and printer are certified together by an independent body, printers placed as the vehicle, bought through customers' pre-approved supplier lists.</p></div>
+</div>
+</div>
+</section>
+
+<section class="band">
+<div class="wrap two">
+<div class="prose">
+<h2>Certified means certified by someone else</h2>
+<p>Not self-certified: certified by an independent body, so that a business serving customers who require it can do so without a lengthy and costly qualification of its own. ULTEM 9085 is the worked case. Stratasys offered it to aircraft makers on the grounds that its certification let them bypass a lengthy certification process, and the FAA report on qualifying it, prepared by the National Institute for Aviation Research, covered that material printed on a Stratasys printer.</p>
+<p>Dental shows the same pattern: TrueDent's upgrade from CE Class I to Class IIa extended the uses it is cleared for to long-term removables, crowns and bridges. For the customer the gain is the qualification effort it does not spend; for Stratasys, the consumables bought to run the qualified pair.</p>
+</div>
+<div class="prose">
+<h2>Why the lead has to be renewed</h2>
+<p>Once shared test data exists, others can qualify against it by showing equivalence, with one batch of material, which Stratasys estimated cut the cost about tenfold. ULTEM 9085 itself is SABIC's material, so what a partnership earns is shared. The advantage lasts only as long as Stratasys keeps adding certified pairs.</p>
+<p>The report names no single blue ocean, because in the author's reading the concept is vague. It names the conditions under which one would exist: a use that needs a material and a printer qualified together, where Stratasys already holds the qualification and a rival would have to repeat it. If a rival takes that space, Stratasys adjusts, and litigates where it applies; if a new one appears, it builds ships to sail it.</p>
+<p><a href="../chapters/plan.html">How the plan funds the pairs</a> · <a href="../report.html#s8">Section 8 in full</a></p>
+</div>
+</div>
+</section>
+
+<!-- mf:foot --><footer class="mffoot band"><div class="wrap"><nav aria-label="Site"><a href="../index.html">Home</a> <a href="../report.html">Full report</a> <a href="../exhibits.html">Exhibits</a> <a href="../report.html#references">References</a> <a href="../report.html#appendix-b">AI-use citations</a></nav><p><b>Materials First</b> is a Quantic Executive MBA capstone strategy report by Travis Neal, submitted on 15 November 2026, with data to close of business on 11 November 2026. It is an academic analysis of public filings and other cited sources: it is not investment advice, and it is not affiliated with or endorsed by Stratasys Ltd. or any other company named.</p><p>Every chart on this site is redrawn from the research notes behind the report, by the same code that drew its exhibits. The report was written with Claude (Anthropic); each use is cited in Appendix B, and each section says how it was written.</p></div></footer><!-- /mf:foot -->
+<script src="../assets/notes-data.js"></script>
+<script src="../assets/charts.js"></script>
+</body>
+</html>

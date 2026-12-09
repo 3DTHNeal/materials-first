@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Capital and options, Materials First</title>
+<meta name="claude:search" content="A deep-dive chapter on capital allocation from a Stratasys strategy report: cash against the amount kept in hand, free capital in three cases, the 11% hurdle on a number line of costs of capital, eight growth options scored with weights the reader can change, share repurchases as the benchmark, and who owns the company. Green, like a ledger of funds.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Barlow+Condensed:wght@700;800&family=Manrope:wght@700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/site.css">
+<style>
+.hero .fig{min-height:380px}
+.own{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,200px),1fr));gap:12px;margin-top:14px}
+.own div{padding:14px 16px;border-radius:10px;background:var(--bg);border:1px solid var(--line)}
+.own b{display:block;font:800 30px/1 Manrope,sans-serif;color:var(--ink)}
+.own span{display:block;font-size:15px;color:var(--ink2);margin-top:6px}
+</style>
+</head>
+<body data-ch="capital">
+<!-- mf:nav --><nav class="mfbar" data-ch="capital" aria-label="Materials First"><div class="mfin"><a class="mfhome" href="../index.html"><svg viewBox="0 0 18 22" aria-hidden="true"><path d="M7.5 0h3v4h-3z" fill="currentColor" opacity=".55"/><path d="M2 4h14v7H2z" fill="currentColor"/><path d="M5.5 11h7l-2.4 4.6H7.9z" fill="currentColor"/><path d="M1 19.5h16" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg><span class="mfword">Materials First</span></a><div class="mflinks" id="mflinks"><a class="mflink" href="../report.html" style="--m:var(--ch-report)"><svg viewBox="0 0 12 12" aria-hidden="true"><path d="M2 1h5.5L10 3.5V11H2z" fill="none" stroke="currentColor" stroke-width="1.3"/><path d="M4 5.5h4M4 7.5h4M4 9.5h2.5" stroke="currentColor" stroke-width="1.1"/></svg>Full report</a><a class="mflink" href="../exhibits.html" style="--m:var(--ch-exhibits)"><svg viewBox="0 0 12 12" aria-hidden="true"><path d="M1 11.4h10" stroke="currentColor" stroke-width="1.2"/><path d="M2 6h2v5H2zM5 2.5h2V11H5zM8 7.5h2V11H8z" fill="currentColor"/></svg>Exhibits</a><span class="mfsep" aria-hidden="true"></span><a class="mflink" href="../chapters/industry.html" style="--m:var(--ch-industry)"><svg viewBox="0 0 12 12" aria-hidden="true"><path d="M1 10h10v2H1zM2.5 7h7v2h-7zM4 4h4v2H4zM5.2 1h1.6v2H5.2z" fill="currentColor"/></svg>Industry</a><a class="mflink" href="../chapters/deals.html" style="--m:var(--ch-deals)"><svg viewBox="0 0 12 12" aria-hidden="true"><circle cx="6" cy="6" r="4.8" fill="none" stroke="currentColor" stroke-width="1.4"/><path d="M6.6 1.4 5 5.4l2.1 1L5.6 10.6" fill="none" stroke="currentColor" stroke-width="1.3"/></svg>Deal record</a><a class="mflink" href="../chapters/consumables.html" style="--m:var(--ch-consumables)"><svg viewBox="0 0 12 12" aria-hidden="true"><path d="M6 .8S2.2 5.5 2.2 8a3.8 3.8 0 0 0 7.6 0C9.8 5.5 6 .8 6 .8z" fill="currentColor"/></svg>Installed base</a><a class="mflink" href="../chapters/certified.html" style="--m:var(--ch-certified)"><svg viewBox="0 0 12 12" aria-hidden="true"><circle cx="6" cy="4.8" r="3.9" fill="none" stroke="currentColor" stroke-width="1.4"/><path d="m4.1 4.9 1.4 1.4 2.5-2.6" fill="none" stroke="currentColor" stroke-width="1.3"/><path d="M3.6 8.2 2.6 11.6l2-.8 1 1.4.4-3M8.4 8.2l1 3.4-2-.8-1 1.4" fill="none" stroke="currentColor" stroke-width="1.1"/></svg>Certified pair</a><a class="mflink" href="../chapters/capital.html" style="--m:var(--ch-capital)" aria-current="page"><svg viewBox="0 0 12 12" aria-hidden="true"><path d="M2.4 1v9.6a1 1 0 0 0 1 1h5.2a1 1 0 0 0 1-1V1" fill="none" stroke="currentColor" stroke-width="1.4"/><path d="M3.1 6.2h5.8v4.6H3.1z" fill="currentColor"/></svg>Capital</a><a class="mflink" href="../chapters/plan.html" style="--m:var(--ch-plan)"><svg viewBox="0 0 12 12" aria-hidden="true"><path d="M1 6h10" stroke="currentColor" stroke-width="1.4"/><circle cx="2.6" cy="6" r="1.8" fill="currentColor"/><circle cx="6" cy="6" r="1.8" fill="currentColor"/><path d="m9.4 3.6 2.2 2.4-2.2 2.4-2.2-2.4z" fill="currentColor"/></svg>The plan</a></div></div></nav><script>{const s=document.getElementById("mflinks"),a=s&&s.querySelector("[aria-current]");if(a&&s.scrollWidth>s.clientWidth)s.scrollLeft=a.offsetLeft-(s.clientWidth-a.offsetWidth)/2}</script><!-- /mf:nav -->
+
+<header class="band field">
+<div class="wrap hero">
+<div>
+<p class="kicker">Deep dive · from <a href="../report.html#s6-5">sections 6.5</a> and <a href="../report.html#s9">9</a></p>
+<h1>Capital, the hurdle and eight options</h1>
+<p class="lede">Stratasys holds $210.7M and no debt. The plan keeps about $95M in hand, treats only what is left over three years as free, and asks every use of it to clear 11%. Then it scores eight ways to spend it.</p>
+<div class="figs">
+<div><b>$95M</b><span>kept in hand: a buffer and an opportunity fund</span></div>
+<div class="acc"><b>$31.5–46.5M</b><span>free capital over three years, base case</span></div>
+<div><b>11%</b><span>hurdle, tested from 9.3% to 13.5%</span></div>
+</div>
+</div>
+<div><div class="fig sweep" data-ex="E7"></div><p class="src">Cash and short-term deposits, US$ millions; the dashed line is what the plan keeps in hand. <a href="../exhibits.html#e7">Exhibit E7</a></p></div>
+</div>
+</header>
+
+<section class="band">
+<div class="wrap split">
+<div>
+<h2>Only what is left above the floor is free</h2>
+<div class="prose">
+<p>The $95M floor is one worst year of operating cash outflow plus a year of capital spending, which the revised 2026 outlook puts at $15M to $20M. It is a buffer against the crises the company already faces, the war in Israel, where a ceasefire has held since April 2026, and tariffs, and a fund for customer needs no plan can foresee.</p>
+<p>The plan's cash lines total about $45M, the top of the base case. The upside case rests on 2025's cash flow repeating, so the plan is not sized on it. In the stress case only the first two initiatives go ahead, with qualification funded by selling stakes ($78.4M carried at 30 September 2026) or, as a fallback, new shares, so that cash stays above the floor.</p>
+</div>
+</div>
+<div><h3 style="margin-top:6px">Free capital over three years, by case</h3><div data-ex="cases"></div><p class="src">Report sections 6.5 and 10. The dollar caps are illustrative splits of the base case; R&amp;D is shifted within the existing budget.</p></div>
+</div>
+</section>
+
+<section class="band tinted">
+<div class="wrap">
+<div class="two" style="align-items:end">
+<h2>With no debt, the hurdle is the cost of equity</h2>
+<p class="lede" style="margin:0 0 14px">Betas of 1.37 and 1.83 give a cost of equity of 11.1% to 16.5%; the Machinery group's beta gives 9.3%. The hurdle is 11%, tested from 9.3% to 13.5%. In 2025, Stratasys earned −12.2% on its invested capital.</p>
+</div>
+<div class="fig short" data-ex="hurdle" data-label="A number line of rates: Stratasys's 2025 return on invested capital of −12.2%, Machinery's cost of capital of 7.7%, costs of equity of 9.3%, 11.1% and 16.5%, and the 11% hurdle tested from 9.3% to 13.5%"></div>
+<p class="src">Author's calculation from Damodaran 2026a. The dark bar beneath is the 12.0% to 14.0% discount rate Stratasys itself used in its goodwill tests, a cross-check (Stratasys Ltd. 2016, 2017, 2021).</p>
+</div>
+</section>
+
+<section class="band">
+<div class="wrap">
+<div class="two" style="align-items:end">
+<h2>Eight options, scored: change the weights and watch the tie break</h2>
+<p class="lede" style="margin:0 0 14px">Each option is scored 1 to 5 on five criteria, weighted equally in the report. Materials built in-house (A) ties with partnerships (D) at 20 of 25, and leads on fit. Give time to value double weight and D goes one point ahead, as the report says.</p>
+</div>
+<div data-ex="options"></div>
+<div class="tbl" style="margin-top:26px"><table class="stack">
+<thead><tr><th>Option</th><th>Ansoff</th><th>Key evidence</th></tr></thead>
+<tbody>
+<tr><td>A. Materials for qualified pairs, organic</td><td>Product development</td><td>Qualification about $0.8M to $3.6M and 9 to 48 months each (assumed from steel-casting figures); restores the 22.0% R&amp;D cut, offset within operating expenses</td></tr>
+<tr><td>D. Partnerships and licensing</td><td>Product development</td><td>Little cash, easy exit; but ULTEM 9085 is SABIC's, so value is shared</td></tr>
+<tr><td>B. New applications, printers as the vehicle</td><td>Market development</td><td>TrueDent the one case; placing printers below price gives up part of $131.6M of 2025 systems revenue</td></tr>
+<tr><td>C. Small materials stakes</td><td>Product development</td><td>Tritone $7.0M and Forward AM with Nexa3D $12.6M fit; Covestro's $60.5M alone exceeds base-case free capital</td></tr>
+<tr><td>F. Software acquisition</td><td>Product development</td><td>Mixed: two software businesses resold above cost, a third for about 5.5% of its price</td></tr>
+<tr><td>G. Owning services</td><td>Forward integration</td><td>Solid Concepts' goodwill ($125.4M) stated as impaired in full in 2015</td></tr>
+<tr><td>H. Metal printing, built</td><td>Related diversification</td><td>No metal line today; the US makers that built their own lost money every year, while two Chinese builders profit; little revenue likely within three years</td></tr>
+<tr><td>E. Metal by acquisition</td><td>Related diversification</td><td>Desktop Metal in Chapter 11 within four months of its purchase; Nikon wrote down SLM; Stratasys sold its metal parts operations in 2023</td></tr>
+</tbody></table></div>
+<div class="two" style="margin-top:22px">
+<div class="prose"><h3>Why A over D when they tie</h3><p>A builds on what Stratasys already holds, certified printer-and-material pairs, and the value it creates stays with Stratasys. D's main asset is shared. So D keeps a role as support for A rather than a rival to it: it costs little, is easy to exit, and can speed A's first certified pairs. With five criteria weighted equally, a one-point change in any would break the tie either way, so the choice rests on fit, not on the total.</p></div>
+<div class="prose"><h3>Metal: not now, not with this capital</h3><p>Stratasys's own plan adds metal after polymer. ExOne lost money in every year from 2011 to 2020 and Velo3D has a going-concern warning, though BLT and Farsoon in China grew 39.7% and 45.4% in 2025 at a profit. A first metal printer and its qualification are unlikely to earn revenue within three years. Metal stays open as a later step, which is also the order in Stratasys's own plan.</p></div>
+</div>
+</div>
+</section>
+
+<section class="band field">
+<div class="wrap split">
+<div>
+<h2>Every option has to beat buying back shares</h2>
+<div class="prose">
+<p>At each stage gate, a program with no credible path above 11% hands its money back through repurchases. The $48.0M left under the board's $50M authorization at the end of 2024 buys about 6.6% of the shares at the 30 September 2026 close of $8.31, or about 8.3% at the 10 November close of $6.56.</p>
+<p>Paying out tax-exempt Israeli income would be taxed at about 10.0%, a cost to weigh against that benchmark. A combination with, or sale to, another company is carried as a risk, not an option: the 2023 contest cost $37.7M plus a $10.0M termination fee.</p>
+</div>
+
+</div>
+<div><div class="fig" data-ex="E6"></div><p class="src">Year-end closing share price; hollow points are a secondary series. <a href="../exhibits.html#e6">Exhibit E6</a></p></div>
+</div>
+<div class="wrap" style="margin-top:clamp(24px,3vw,40px)">
+<h3>Who owns Stratasys</h3>
+<div class="own">
+<div><b>14.6%</b><span>Fortissimo, bought at $10.30 in 2025; lock-up ended 7 October 2026</span></div>
+<div><b>11.0%</b><span>Nano Dimension, under new control since July 2026, strategic review open</span></div>
+<div><b>9.1%</b><span>Rubric Capital</span></div>
+<div><b>6.7%</b><span>Neuberger Berman</span></div>
+</div>
+<p class="src">The four together own about 41%. At the annual meeting on 10 November 2026, about 21% of votes went against the chairman and the chair of the audit committee. Israeli law requires a tender offer to cross holdings of 25%, 45% and 90%, which slows any change of control (report section 6.4).</p>
+</div>
+</section>
+
+<!-- mf:foot --><footer class="mffoot band"><div class="wrap"><nav aria-label="Site"><a href="../index.html">Home</a> <a href="../report.html">Full report</a> <a href="../exhibits.html">Exhibits</a> <a href="../report.html#references">References</a> <a href="../report.html#appendix-b">AI-use citations</a></nav><p><b>Materials First</b> is a Quantic Executive MBA capstone strategy report by Travis Neal, submitted on 15 November 2026, with data to close of business on 11 November 2026. It is an academic analysis of public filings and other cited sources: it is not investment advice, and it is not affiliated with or endorsed by Stratasys Ltd. or any other company named.</p><p>Every chart on this site is redrawn from the research notes behind the report, by the same code that drew its exhibits. The report was written with Claude (Anthropic); each use is cited in Appendix B, and each section says how it was written.</p></div></footer><!-- /mf:foot -->
+<script src="../assets/notes-data.js"></script>
+<script src="../assets/charts.js"></script>
+</body>
+</html>

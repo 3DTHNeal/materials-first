@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Installed base, Materials First</title>
+<meta name="claude:search" content="A deep-dive chapter on Stratasys's razor-and-blade model from a strategy report: printers falling while materials hold, five years of financial ratios, the long-run revenue and losses, what the closed-materials years do and do not show, and the risk of rivals selling materials for printers already installed. Cyan charts printed in with a printhead pass.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Barlow+Condensed:wght@700;800&family=Saira+Condensed:wght@600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/site.css">
+<style>
+.hero{grid-template-columns:minmax(0,7fr) minmax(0,5fr)}
+.hero .fig{min-height:400px}
+.drops{display:flex;gap:6px;margin:0 0 14px}
+.drops i{width:12px;height:16px;border-radius:50% 50% 50% 50%/60% 60% 40% 40%;background:var(--c)}
+.loop{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:0;margin:20px 0 0;counter-reset:s}
+.loop div{position:relative;padding:14px 16px 16px 0;border-top:3px solid var(--hue)}
+.loop div::before{counter-increment:s;content:counter(s);font:700 30px/1 "Saira Condensed",sans-serif;color:var(--acc);display:block;margin-bottom:6px}
+.loop b{display:block;font-size:17px;line-height:1.25}
+.loop span{display:block;font-size:15px;color:var(--ink2);margin-top:4px}
+@media(max-width:760px){.loop{grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:0 16px}}
+@media(max-width:900px){.hero{grid-template-columns:minmax(0,1fr)}}
+.stackup{display:grid;gap:clamp(16px,2vw,24px);margin-top:6px}
+.stackup .prose{columns:2 340px;column-gap:clamp(24px,4vw,64px)}
+.stackup .prose p{break-inside:avoid}
+</style>
+</head>
+<body data-ch="consumables">
+<!-- mf:nav --><nav class="mfbar" data-ch="consumables" aria-label="Materials First"><div class="mfin"><a class="mfhome" href="../index.html"><svg viewBox="0 0 18 22" aria-hidden="true"><path d="M7.5 0h3v4h-3z" fill="currentColor" opacity=".55"/><path d="M2 4h14v7H2z" fill="currentColor"/><path d="M5.5 11h7l-2.4 4.6H7.9z" fill="currentColor"/><path d="M1 19.5h16" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg><span class="mfword">Materials First</span></a><div class="mflinks" id="mflinks"><a class="mflink" href="../report.html" style="--m:var(--ch-report)"><svg viewBox="0 0 12 12" aria-hidden="true"><path d="M2 1h5.5L10 3.5V11H2z" fill="none" stroke="currentColor" stroke-width="1.3"/><path d="M4 5.5h4M4 7.5h4M4 9.5h2.5" stroke="currentColor" stroke-width="1.1"/></svg>Full report</a><a class="mflink" href="../exhibits.html" style="--m:var(--ch-exhibits)"><svg viewBox="0 0 12 12" aria-hidden="true"><path d="M1 11.4h10" stroke="currentColor" stroke-width="1.2"/><path d="M2 6h2v5H2zM5 2.5h2V11H5zM8 7.5h2V11H8z" fill="currentColor"/></svg>Exhibits</a><span class="mfsep" aria-hidden="true"></span><a class="mflink" href="../chapters/industry.html" style="--m:var(--ch-industry)"><svg viewBox="0 0 12 12" aria-hidden="true"><path d="M1 10h10v2H1zM2.5 7h7v2h-7zM4 4h4v2H4zM5.2 1h1.6v2H5.2z" fill="currentColor"/></svg>Industry</a><a class="mflink" href="../chapters/deals.html" style="--m:var(--ch-deals)"><svg viewBox="0 0 12 12" aria-hidden="true"><circle cx="6" cy="6" r="4.8" fill="none" stroke="currentColor" stroke-width="1.4"/><path d="M6.6 1.4 5 5.4l2.1 1L5.6 10.6" fill="none" stroke="currentColor" stroke-width="1.3"/></svg>Deal record</a><a class="mflink" href="../chapters/consumables.html" style="--m:var(--ch-consumables)" aria-current="page"><svg viewBox="0 0 12 12" aria-hidden="true"><path d="M6 .8S2.2 5.5 2.2 8a3.8 3.8 0 0 0 7.6 0C9.8 5.5 6 .8 6 .8z" fill="currentColor"/></svg>Installed base</a><a class="mflink" href="../chapters/certified.html" style="--m:var(--ch-certified)"><svg viewBox="0 0 12 12" aria-hidden="true"><circle cx="6" cy="4.8" r="3.9" fill="none" stroke="currentColor" stroke-width="1.4"/><path d="m4.1 4.9 1.4 1.4 2.5-2.6" fill="none" stroke="currentColor" stroke-width="1.3"/><path d="M3.6 8.2 2.6 11.6l2-.8 1 1.4.4-3M8.4 8.2l1 3.4-2-.8-1 1.4" fill="none" stroke="currentColor" stroke-width="1.1"/></svg>Certified pair</a><a class="mflink" href="../chapters/capital.html" style="--m:var(--ch-capital)"><svg viewBox="0 0 12 12" aria-hidden="true"><path d="M2.4 1v9.6a1 1 0 0 0 1 1h5.2a1 1 0 0 0 1-1V1" fill="none" stroke="currentColor" stroke-width="1.4"/><path d="M3.1 6.2h5.8v4.6H3.1z" fill="currentColor"/></svg>Capital</a><a class="mflink" href="../chapters/plan.html" style="--m:var(--ch-plan)"><svg viewBox="0 0 12 12" aria-hidden="true"><path d="M1 6h10" stroke="currentColor" stroke-width="1.4"/><circle cx="2.6" cy="6" r="1.8" fill="currentColor"/><circle cx="6" cy="6" r="1.8" fill="currentColor"/><path d="m9.4 3.6 2.2 2.4-2.2 2.4-2.2-2.4z" fill="currentColor"/></svg>The plan</a></div></div></nav><script>{const s=document.getElementById("mflinks"),a=s&&s.querySelector("[aria-current]");if(a&&s.scrollWidth>s.clientWidth)s.scrollLeft=a.offsetLeft-(s.clientWidth-a.offsetWidth)/2}</script><!-- /mf:nav -->
+
+<header class="band field">
+<div class="wrap hero">
+<div>
+<div class="key"><span><i style="--c:var(--ink3)"></i>Systems: the printers</span><span><i style="--c:var(--hue)"></i>Consumables: the materials they use</span></div>
+<div class="fig sweep" data-ex="E9" data-label="Stratasys systems revenue falling from $187.6M in 2023 to $131.6M in 2025 while consumables stay near $250M"></div>
+<p class="src">Stratasys revenue by type, US$ millions; services not shown. <a href="../exhibits.html#e9">Exhibit E9</a></p>
+</div>
+<div>
+<div class="drops" aria-hidden="true"><i style="--c:#00a3c8"></i><i style="--c:#e0087e"></i><i style="--c:#f5c800"></i><i style="--c:var(--ink)"></i></div>
+<p class="kicker">Deep dive · from <a href="../report.html#s6-1">sections 6.1</a> and <a href="../report.html#s10">10</a></p>
+<h1>The installed base pays the bills</h1>
+<p class="lede">Printers that are already installed keep buying materials when new sales fall. That is why Stratasys still stands, and why fewer new printers is the slow risk: the base that materials depend on shrinks with them.</p>
+<div class="figs">
+<div class="acc"><b>76.1%</b><span>of 2025 revenue from consumables and services</span></div>
+<div class="bad"><b>−41.4%</b><span>systems revenue, 2022 to 2025</span></div>
+<div class="acc"><b>+9.3%</b><span>consumables revenue over the same years</span></div>
+</div>
+</div>
+</div>
+</header>
+
+<section class="band">
+<div class="wrap">
+<h2>Gross margin is healthy; operating costs eat it</h2>
+<div class="stackup">
+<div class="prose">
+<p>Gross margin was 41.2% in 2025, above the 37.47% average of the Machinery group, but operating costs took 54.4% of revenue, so the operating margin was −13.2%. It has been negative in every year shown, and return on invested capital has stayed between −11.5% and −16.5%.</p>
+<p>Cash fell from $502.2M in 2021 to $150.7M in 2024 and was refilled by the $119.3M of net proceeds from Fortissimo's 2025 investment. Every annual report from fiscal 2012 on has said, in nearly the same words, that new materials will grow both the 3D printing market and Stratasys's share of it.</p>
+</div>
+<div class="tbl"><table>
+<thead><tr><th>Year</th><th class="num">Revenue, $M</th><th class="num">Growth</th><th class="num">Gross margin</th><th class="num">Operating margin</th><th class="num">ROIC</th><th class="num">Cash and deposits, $M</th></tr></thead>
+<tbody>
+<tr><td>2021</td><td class="num">607.2</td><td class="num">+16.6%</td><td class="num">42.8%</td><td class="num">−13.0%</td><td class="num">−16.5%</td><td class="num">502.2</td></tr>
+<tr><td>2022</td><td class="num">651.5</td><td class="num">+7.3%</td><td class="num">42.4%</td><td class="num">−8.8%</td><td class="num">−11.5%</td><td class="num">327.8</td></tr>
+<tr><td>2023</td><td class="num">627.6</td><td class="num">−3.7%</td><td class="num">42.5%</td><td class="num">−14.0%</td><td class="num">−13.8%</td><td class="num">162.6</td></tr>
+<tr><td>2024</td><td class="num">572.5</td><td class="num">−8.8%</td><td class="num">44.9%</td><td class="num">−15.0%</td><td class="num">−13.0%</td><td class="num">150.7</td></tr>
+<tr><td>2025</td><td class="num">551.1</td><td class="num">−3.7%</td><td class="num">41.2%</td><td class="num">−13.2%</td><td class="num">−12.2%</td><td class="num">244.5</td></tr>
+</tbody></table></div>
+</div>
+<p class="src">Source: Stratasys annual reports on Form 20-F; ratios and return on invested capital computed by the author (report section 6.1).</p>
+</div>
+</section>
+
+<section class="band tinted">
+<div class="wrap split">
+<div>
+<h2>Sixteen years in two panels</h2>
+<div class="prose">
+<p>Revenue rose from $117.8M in 2010 to $750.1M in 2014, with the Objet merger and MakerBot, and has drifted down since. The deep red bars are not the business failing in a single year; they are goodwill written off, the bill for the deals arriving.</p>
+<p>From 2015 to 2025 R&amp;D ran at 14.0% to 17.6% of revenue while revenue fell from $696.0M to $551.1M, so organic spending has no proven return either. The plan starts measuring it.</p>
+<p><a href="../chapters/deals.html">The deal record behind the red bars</a></p>
+</div>
+</div>
+<div><div class="fig tall" data-ex="E1"></div><p class="src">US$ millions, as first reported. <a href="../exhibits.html#e1">Exhibit E1</a></p></div>
+</div>
+</section>
+
+<section class="band">
+<div class="wrap">
+<div class="two" style="align-items:end">
+<h2>Locking the materials neither kept rivals out nor drove customers away</h2>
+<p class="lede" style="margin:0 0 14px">The filings cannot show whether closing the system helped. What they can show is narrower, and it overturned a belief the author had held without data.</p>
+</div>
+<div class="loop">
+<div><b>2012 to 2018: closed</b><span>Every annual report treated Stratasys's materials as proprietary.</span></div>
+<div><b>From 2014: rivals anyway</b><span>Each report says other companies sell consumables for Stratasys printers.</span></div>
+<div><b>Growth followed printers</b><span>Consumables grew 47.7% in 2012 as reported (26.0% in non-GAAP terms), slowing to 2.2% by 2018 as printer sales weakened.</span></div>
+<div><b>By 2025: open</b><span>An open materials tier, and from October 2025 a marketplace for third parties' materials.</span></div>
+</div>
+<div class="two" style="margin-top:30px">
+<div class="prose">
+<p>Consumables revenue rose in every closed year, and each year the company credited its installed base and how much customers used it, never the closed policy. In 2012 it put the growth down to strong sales of its Fortus printers in 2012 and 2011. No filing says whether customers bought the printer for its materials or the materials because they owned the printer.</p>
+<p>So the report keeps the open tier and offers the certified printer-and-material pair as a choice customers make for its value: the qualification effort it saves them. The certified supply chain is meant to win on value, not to lock customers in.</p>
+</div>
+<blockquote><p>"Under Stratasys's closed materials policy, consumables revenue still rose every year from 2012 to 2018, and the company credited its installed base of printers, never the policy. … The available evidence implies that locking was neutral in its impact."</p><cite>The author, reflective statement, section 13</cite></blockquote>
+</div>
+</div>
+</section>
+
+<section class="band field">
+<div class="wrap split">
+<div>
+<h2>The slow risk: competition for the installed base</h2>
+<div class="prose">
+<p>Fewer printers are being added while rivals sell materials for those already in place, a risk Stratasys lists among its own. The plan answers with independently certified printer-and-material pairs that customers choose on value, and patents on new applications, enforced where they are infringed.</p>
+<p>Enforcement works and costs. In September 2026 a US jury found that Bambu Lab companies had willfully infringed four Stratasys patents and awarded $27.6M as a running royalty. On 29 September the Patent Office found the asserted claims of two of the four unpatentable, subject to appeal; the jury had awarded $2.8M on those two. Stratasys's litigation expenses rose by $9.1M over the first nine months of 2026.</p>
+</div>
+</div>
+<div>
+<h3 style="margin-top:4px">What the plan will start to measure</h3>
+<div class="tbl"><table class="stack">
+<thead><tr><th>KPI</th><th>Baseline</th><th>Target, fiscal 2029</th></tr></thead>
+<tbody>
+<tr><td>Consumables share of revenue</td><td>45.1% (2025)</td><td>Over 50%</td></tr>
+<tr><td>Consumables revenue per placed printer, in the pilot</td><td>Not disclosed</td><td>Scale only if the path clears 11%</td></tr>
+<tr><td>Share of consumables revenue from materials launched in the last three years</td><td>Not disclosed</td><td>Disclosed from 2027, then rising</td></tr>
+<tr><td>Materials share of R&amp;D</td><td>Not disclosed</td><td>Disclosed from 2027, then rising</td></tr>
+</tbody></table></div>
+<p class="src">Report section 11. Consumables per printer and customer retention are not disclosed, so the plan starts measuring them and gives no baseline. <a href="../chapters/plan.html">The full scorecard</a></p>
+</div>
+</div>
+</section>
+
+<!-- mf:foot --><footer class="mffoot band"><div class="wrap"><nav aria-label="Site"><a href="../index.html">Home</a> <a href="../report.html">Full report</a> <a href="../exhibits.html">Exhibits</a> <a href="../report.html#references">References</a> <a href="../report.html#appendix-b">AI-use citations</a></nav><p><b>Materials First</b> is a Quantic Executive MBA capstone strategy report by Travis Neal, submitted on 15 November 2026, with data to close of business on 11 November 2026. It is an academic analysis of public filings and other cited sources: it is not investment advice, and it is not affiliated with or endorsed by Stratasys Ltd. or any other company named.</p><p>Every chart on this site is redrawn from the research notes behind the report, by the same code that drew its exhibits. The report was written with Claude (Anthropic); each use is cited in Appendix B, and each section says how it was written.</p></div></footer><!-- /mf:foot -->
+<script src="../assets/notes-data.js"></script>
+<script src="../assets/charts.js"></script>
+</body>
+</html>

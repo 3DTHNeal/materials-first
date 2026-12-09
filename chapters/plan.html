@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The plan, Materials First</title>
+<meta name="claude:search" content="A deep-dive chapter on the action plan of a Stratasys strategy report: a timeline to September 2029 with qualification in three waves and two stage gates, five initiatives with owners and cash caps, a balanced scorecard, the stakeholders to win over, the US and Israel sides of the company, the risks, and the decision asked of the board. Violet milestone lines on white.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Barlow+Condensed:wght@700;800&family=Figtree:wght@700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/site.css">
+<style>
+.head{display:grid;grid-template-columns:minmax(0,6fr) minmax(0,5fr);gap:16px clamp(24px,4vw,56px);align-items:end;margin-bottom:clamp(20px,3vw,32px)}
+.head .lede{margin:0}
+.board{background:var(--bg);border-radius:12px;padding:clamp(16px,2.4vw,28px)}
+.sh{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,270px),1fr));gap:12px;margin-top:14px}
+.sh div{padding:14px 16px;border-radius:10px;border:1px solid var(--line);background:var(--bg)}
+.sh div.hi{border-color:var(--hue);box-shadow:inset 0 0 0 1px var(--hue)}
+.sh b{display:block;font-size:17px;line-height:1.25}
+.sh small{display:inline-block;font:700 12.5px/1 var(--text);padding:4px 8px;border-radius:10px;background:var(--panel);color:var(--ink2);margin:6px 0}
+.sh .hi small{background:var(--hue);color:var(--bg)}
+.sh span{display:block;font-size:15px;color:var(--ink2)}
+.risks{list-style:none;padding:0;margin:14px 0 0;display:grid;gap:0}
+.risks li{display:grid;grid-template-columns:2.4em minmax(0,1fr);gap:4px 12px;padding:12px 0;border-bottom:1px solid var(--line)}
+.risks li::before{content:"";width:16px;height:16px;margin-top:4px;background:var(--neg);transform:rotate(45deg) scale(.8)}
+.risks b{color:var(--ink)}
+.risks span{color:var(--ink2)}
+.risks b,.risks span{grid-column:2}
+.risks li::before{grid-row:1/3;grid-column:1}
+.decide{font:800 clamp(24px,2.8vw,34px)/1.2 Figtree,sans-serif;max-width:30ch;margin:0 0 14px}
+@media(max-width:900px){.head{grid-template-columns:minmax(0,1fr)}}
+</style>
+</head>
+<body data-ch="plan">
+<!-- mf:nav --><nav class="mfbar" data-ch="plan" aria-label="Materials First"><div class="mfin"><a class="mfhome" href="../index.html"><svg viewBox="0 0 18 22" aria-hidden="true"><path d="M7.5 0h3v4h-3z" fill="currentColor" opacity=".55"/><path d="M2 4h14v7H2z" fill="currentColor"/><path d="M5.5 11h7l-2.4 4.6H7.9z" fill="currentColor"/><path d="M1 19.5h16" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg><span class="mfword">Materials First</span></a><div class="mflinks" id="mflinks"><a class="mflink" href="../report.html" style="--m:var(--ch-report)"><svg viewBox="0 0 12 12" aria-hidden="true"><path d="M2 1h5.5L10 3.5V11H2z" fill="none" stroke="currentColor" stroke-width="1.3"/><path d="M4 5.5h4M4 7.5h4M4 9.5h2.5" stroke="currentColor" stroke-width="1.1"/></svg>Full report</a><a class="mflink" href="../exhibits.html" style="--m:var(--ch-exhibits)"><svg viewBox="0 0 12 12" aria-hidden="true"><path d="M1 11.4h10" stroke="currentColor" stroke-width="1.2"/><path d="M2 6h2v5H2zM5 2.5h2V11H5zM8 7.5h2V11H8z" fill="currentColor"/></svg>Exhibits</a><span class="mfsep" aria-hidden="true"></span><a class="mflink" href="../chapters/industry.html" style="--m:var(--ch-industry)"><svg viewBox="0 0 12 12" aria-hidden="true"><path d="M1 10h10v2H1zM2.5 7h7v2h-7zM4 4h4v2H4zM5.2 1h1.6v2H5.2z" fill="currentColor"/></svg>Industry</a><a class="mflink" href="../chapters/deals.html" style="--m:var(--ch-deals)"><svg viewBox="0 0 12 12" aria-hidden="true"><circle cx="6" cy="6" r="4.8" fill="none" stroke="currentColor" stroke-width="1.4"/><path d="M6.6 1.4 5 5.4l2.1 1L5.6 10.6" fill="none" stroke="currentColor" stroke-width="1.3"/></svg>Deal record</a><a class="mflink" href="../chapters/consumables.html" style="--m:var(--ch-consumables)"><svg viewBox="0 0 12 12" aria-hidden="true"><path d="M6 .8S2.2 5.5 2.2 8a3.8 3.8 0 0 0 7.6 0C9.8 5.5 6 .8 6 .8z" fill="currentColor"/></svg>Installed base</a><a class="mflink" href="../chapters/certified.html" style="--m:var(--ch-certified)"><svg viewBox="0 0 12 12" aria-hidden="true"><circle cx="6" cy="4.8" r="3.9" fill="none" stroke="currentColor" stroke-width="1.4"/><path d="m4.1 4.9 1.4 1.4 2.5-2.6" fill="none" stroke="currentColor" stroke-width="1.3"/><path d="M3.6 8.2 2.6 11.6l2-.8 1 1.4.4-3M8.4 8.2l1 3.4-2-.8-1 1.4" fill="none" stroke="currentColor" stroke-width="1.1"/></svg>Certified pair</a><a class="mflink" href="../chapters/capital.html" style="--m:var(--ch-capital)"><svg viewBox="0 0 12 12" aria-hidden="true"><path d="M2.4 1v9.6a1 1 0 0 0 1 1h5.2a1 1 0 0 0 1-1V1" fill="none" stroke="currentColor" stroke-width="1.4"/><path d="M3.1 6.2h5.8v4.6H3.1z" fill="currentColor"/></svg>Capital</a><a class="mflink" href="../chapters/plan.html" style="--m:var(--ch-plan)" aria-current="page"><svg viewBox="0 0 12 12" aria-hidden="true"><path d="M1 6h10" stroke="currentColor" stroke-width="1.4"/><circle cx="2.6" cy="6" r="1.8" fill="currentColor"/><circle cx="6" cy="6" r="1.8" fill="currentColor"/><path d="m9.4 3.6 2.2 2.4-2.2 2.4-2.2-2.4z" fill="currentColor"/></svg>The plan</a></div></div></nav><script>{const s=document.getElementById("mflinks"),a=s&&s.querySelector("[aria-current]");if(a&&s.scrollWidth>s.clientWidth)s.scrollLeft=a.offsetLeft-(s.clientWidth-a.offsetWidth)/2}</script><!-- /mf:nav -->
+
+<header class="band field">
+<div class="wrap">
+<div class="head">
+<div><p class="kicker">Deep dive · from <a href="../report.html#s10">sections 10</a>, <a href="../report.html#s11">11</a> and <a href="../report.html#s12">12</a></p>
+<h1>Three waves, two gates</h1></div>
+<p class="lede">A materials-led organic build, staged and gated against the 11% hurdle, within about $45M over three years. Qualification starts in three waves, the first in 2027 and the next two after a gate, each planned from its minimum time with slack for overruns, because a program takes 9 to 48 months and can run longer.</p>
+</div>
+<div class="board"><div data-ex="E11"></div></div>
+<div class="figs">
+<div class="acc"><b>6 to 8</b><span>qualification programs, in three waves of 2 or 3</span></div>
+<div><b>About $45M</b><span>in cash caps over three years, the top of the base case</span></div>
+<div><b>Yearly</b><span>stage gates, from the fourth quarter of 2027</span></div>
+<div><b>About $95M</b><span>the cash floor the plan never goes below</span></div>
+</div>
+</div>
+</header>
+
+<section class="band">
+<div class="wrap">
+<h2>Five initiatives, each with an owner, a milestone and a cap</h2>
+<div class="tbl"><table class="stack">
+<thead><tr><th>Initiative</th><th>Owner</th><th>Milestones, to 30 Sep 2029</th><th>KPI</th><th>Baseline</th><th>Target</th><th>Cost</th></tr></thead>
+<tbody>
+<tr><td>1. R&amp;D toward materials</td><td>CEO; head of R&amp;D</td><td>Reallocation decided in Q1 2027; held each year</td><td>R&amp;D spend; materials share of R&amp;D</td><td>$77.3M, 14.0% of revenue (2025); share not disclosed</td><td>Back toward $99.1M, no rise in total operating expenses; share reported from 2027</td><td>Within the budget</td></tr>
+<tr><td>2. Qualification programs</td><td>Head of R&amp;D; aerospace, defense and dental heads</td><td>6 to 8 targets chosen in Q1 2027; waves start in 2027, after the Q4 2027 gate and after the Q4 2028 gate; first complete in 2028 at the earliest</td><td>Qualified pairs completed; time per program</td><td>None new; 9 to 48 months each, longer if a program overruns</td><td>The first completed; each within its planned time plus slack</td><td>Up to $20M</td></tr>
+<tr><td>3. Partnerships and licenses</td><td>Business development</td><td>First signed in 2027</td><td>Agreements signed</td><td>None under this plan</td><td>2 or 3 by 2029</td><td>Little cash</td></tr>
+<tr><td>4. Small materials stakes</td><td>CFO; corporate development</td><td>Screen in 2027; one or two deals in 2028</td><td>No impairment within five years</td><td>Covestro (2023), no impairment so far</td><td>No impairment within five years</td><td>Up to $15M</td></tr>
+<tr><td>5. New-application pilot</td><td>CEO; segment head</td><td>Chosen 2027; launched 2028; scale or stop 2029</td><td>Consumables revenue per placed printer</td><td>Not disclosed</td><td>Scale only if the path clears 11%</td><td>Up to $10M</td></tr>
+<tr><td>Stage gates</td><td>CFO; board</td><td>Every 12 months from Q4 2027</td><td>Gates held; money handed back when one fails</td><td>$48.0M of repurchase room</td><td>Every gate on time</td><td>None beyond repurchases</td></tr>
+</tbody></table></div>
+<p class="src">Owners are roles; targets are the author's goals, not forecasts (report section 11). Conditions from the stakeholder review: any stake in a company Fortissimo controls goes to the audit committee (Tritone is 65.15% Fortissimo's), and the pilot shares consumables revenue with the resellers who place the printers.</p>
+</div>
+</section>
+
+<section class="band tinted">
+<div class="wrap split">
+<div>
+<h2>The scorecard counts what sells, not what launches</h2>
+<div class="prose">
+<p>No target is set for the number of new materials. A material launches when a qualified customer need exists, and whether and when that happens depends on demand and on qualification; a count fixed in advance would reward volume over value. </p>
+<p>The scorecard therefore measures the share of consumables revenue from materials launched in the last three years. That share, customer retention and consumables per printer are not disclosed today, so the plan starts measuring them and gives no baseline.</p>
+</div>
+</div>
+<div class="tbl"><table class="stack">
+<thead><tr><th>View</th><th>KPI</th><th>Baseline</th><th>Target, fiscal 2029</th></tr></thead>
+<tbody>
+<tr><td>Financial</td><td>Revenue growth</td><td>−3.7% (2025); 2026 outlook, revised 12 Nov 2026, +0.9% to +1.8%</td><td>Positive every year, nearing the industry's ~10%</td></tr>
+<tr><td>Financial</td><td>Operating margin</td><td>−13.2% (2025)</td><td>Break-even or better</td></tr>
+<tr><td>Financial</td><td>Return on invested capital</td><td>−12.2% (2025)</td><td>Positive, on a path to 11%</td></tr>
+<tr><td>Financial</td><td>Cash and short-term deposits</td><td>$210.7M; no debt</td><td>Never below about $95M; no debt</td></tr>
+<tr><td>Customer</td><td>Consumables share of revenue</td><td>45.1% (2025)</td><td>Over 50%</td></tr>
+<tr><td>Customer</td><td>Aerospace and defense growth</td><td>More than 35% (Q3 2026)</td><td>Faster than total revenue every year</td></tr>
+<tr><td>Internal process</td><td>Qualified pairs completed</td><td>None new</td><td>6 to 8 started in three waves, the first completed (the capacity the $20M funds, not a forecast)</td></tr>
+<tr><td>Internal process</td><td>Stage gates held on time</td><td>No such process today</td><td>Every gate</td></tr>
+<tr><td>Learning and growth</td><td>Materials share of R&amp;D</td><td>Not disclosed</td><td>Disclosed from 2027, then rising</td></tr>
+<tr><td>Learning and growth</td><td>Share of consumables revenue from materials launched in the last three years</td><td>Not disclosed (latest launches: ULTEM 1010 on the F3300 and TUF1, Q1 2026)</td><td>Disclosed from 2027, then rising</td></tr>
+</tbody></table>
+<p class="src">Framework, Kaplan and Norton 1992 (report section 11).</p></div>
+</div>
+</section>
+
+<section class="band">
+<div class="wrap">
+<div class="two" style="align-items:end">
+<h2>The hardest stakeholder to win over is likely the chief executive</h2>
+<p class="lede" style="margin:0 0 14px">In the author's judgment, strategies of this kind often trail "cheaper" ones in the short term, and the chief executive answers for short-term results. The latest annual report also keeps open deploying capital on "value-enhancing, inorganic opportunities". The plan makes the longer case reviewable at each step: a gate against the 11% hurdle, a cash floor of about $95M, and repurchases as the benchmark.</p>
+</div>
+<div class="sh">
+<div class="hi"><b>Board and management</b><small>Influence: high</small><span>Have said they may pursue acquisitions. The plan asks them to set large deals aside and own the initiatives.</span></div>
+<div class="hi"><b>Fortissimo, 14.6%</b><small>Influence: high</small><span>A board designee; bought at $10.30, and the share closed at $6.56 on 10 November 2026. Asked to back a three-year gated plan; any Tritone stake goes to the audit committee.</span></div>
+<div class="hi"><b>Governments and regulators</b><small>Influence: high in qualified segments</small><span>FAA, FDA, CE bodies, the Defense Department, the Israel Innovation Authority, ECHA. Care about safety, defense supply and know-how in Israel; the plan meets them through qualifications, compliance and procurement.</span></div>
+<div><b>Customers</b><small>Influence: medium to high</small><span>GM, Toyota, Boeing, BAE Systems, Blue Origin, the U.S. Military, Mayo Clinic. Want lower qualification cost and time; asked to adopt qualified packages, and the open tier stays.</span></div>
+<div><b>Nano Dimension, 11.0%</b><small>Influence: medium</small><span>New control since July 2026; wants an exit. Nothing is asked; it is carried as a sale risk.</span></div>
+<div><b>Other holders</b><small>Influence: medium</small><span>Rubric Capital 9.1%; about 21% voted against the chairman. The gates and the repurchase benchmark answer them.</span></div>
+<div><b>Employees, 1,757</b><small>Influence: medium</small><span>474 in Israel. Want security after the 2024 cut; the plan has to keep and add materials scientists.</span></div>
+<div><b>Resellers, over 140</b><small>Influence: medium</small><span>Earn their margin on printer sales, so the pilot shares consumables revenue with them.</span></div>
+<div><b>Suppliers and partners</b><small>Influence: medium</small><span>Ricoh, SABIC, BASF, Henkel, Arkema. Co-develop; dependence on a single supplier is a risk.</span></div>
+</div>
+<p class="src">Report section 12; framework, Freeman 1984.</p>
+</div>
+</section>
+
+<section class="band tinted">
+<div class="wrap two">
+<div class="prose">
+<h2>Two sides, one company</h2>
+<p>Stratasys Ltd. came out of the 2012 merger of Stratasys, Inc., based in Minnesota, and Objet Ltd., an Israeli company, and keeps two headquarters, in Minnetonka and Rehovot. Israel holds the PolyJet printer factory and all PolyJet research; most industrial systems are made in Minnesota. The fiscal 2025 report planned to move production at Kiryat Gat to Eden Prairie, Minnesota in the second half of 2026. Of 1,757 employees, 474 (27.0%) are in Israel, where the chief executive and chief financial officer work.</p>
+<p>The plan's two lead segments use both sides: the aerospace qualification is for an FDM material, made mainly in Minnesota, while the dental printers are PolyJet systems, researched in Israel. Grant-funded know-how needs the Israel Innovation Authority's approval to move abroad, with a redemption fee of up to 600% of the grants plus interest; the filings do not say which products were built with grant funding. Paying out tax-exempt Israeli income would be taxed at about 10.0%, a cost to weigh against repurchases.</p>
+<p>When the merger was proposed, Objet's board weighed the risk of two companies that may have significantly different corporate cultures. No source read measures how well the two sides cooperate today, and the report says so as a limit.</p>
+</div>
+<div>
+<h2>The risks the plan carries</h2>
+<ul class="risks">
+<li><b>Competition for the installed base</b><span>Fewer printers are being added while rivals sell materials for those already in place. The answer: independently certified pairs that customers choose on value, and patents on new applications, enforced where they are infringed.</span></li>
+<li><b>A change of control</b><span>Fortissimo has been free to sell since 7 October 2026, and Nano Dimension's review is open.</span></li>
+<li><b>Qualification running past the horizon</b><span>9 to 48 months each in the figures used, and longer if one overruns: the reason for waves.</span></li>
+<li><b>Shared test data</b><span>The same data that proves a pair lowers the gate for rivals.</span></li>
+<li><b>Israel and tariffs</b><span>A ceasefire has held since April 2026; tariffs added about $5.6M of cost in 2025.</span></li>
+</ul>
+<p class="small" style="margin-top:12px">The trade-off accepted: slower, staged growth instead of buying scale.</p>
+</div>
+</div>
+</section>
+
+<section class="band field">
+<div class="wrap split">
+<div><p class="kicker">The decision asked of the board</p>
+<p class="decide">Approve the staged plan and its first gate, with the capital limits above and repurchases as the benchmark.</p></div>
+<div class="prose">
+<p>A program is stopped only when it has no credible path above the 11% hurdle, not because a quarter was hard. The plan rests on restoring R&amp;D that fell 22.0% in 2025, from $99.1M to $77.3M, so it runs against the direction of recent spending, and most of qualification's payoff falls late in the three years or beyond them.</p>
+<p><a href="../report.html#s10">Read sections 10 to 12 in full</a> · <a href="../chapters/capital.html">How much capital, at what hurdle</a></p>
+</div>
+</div>
+</section>
+
+<!-- mf:foot --><footer class="mffoot band"><div class="wrap"><nav aria-label="Site"><a href="../index.html">Home</a> <a href="../report.html">Full report</a> <a href="../exhibits.html">Exhibits</a> <a href="../report.html#references">References</a> <a href="../report.html#appendix-b">AI-use citations</a></nav><p><b>Materials First</b> is a Quantic Executive MBA capstone strategy report by Travis Neal, submitted on 15 November 2026, with data to close of business on 11 November 2026. It is an academic analysis of public filings and other cited sources: it is not investment advice, and it is not affiliated with or endorsed by Stratasys Ltd. or any other company named.</p><p>Every chart on this site is redrawn from the research notes behind the report, by the same code that drew its exhibits. The report was written with Claude (Anthropic); each use is cited in Appendix B, and each section says how it was written.</p></div></footer><!-- /mf:foot -->
+<script src="../assets/notes-data.js"></script>
+<script src="../assets/charts.js"></script>
+</body>
+</html>
