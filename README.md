@@ -32,7 +32,7 @@ The report's own figures were also checked against the notes ([section 4](https:
 What this doesn't show:
 
 - "0 failed" doesn't mean the report is right. A figure can be in its source and still be misread, or used to argue the wrong thing. The ratings, scores and recommendation are judgments, which Drillcore can't check.
-- Some of the notes weren't judged at all, such as 97 rows of figures with no source key. Appendix C lists each kind.
+- Some of the notes weren't judged at all, among them 1,134 inputs to worked-out figures and 97 rows of figures with no source key. Appendix C lists each kind.
 - The report's own tables were checked by hand, not by Drillcore.
 - Rereading, by the author and by Claude, still found errors. In Appendix A alone it led to 33 corrections, then 54 more ([Appendix B](https://3dthneal.github.io/materials-first/report.html#appendix-b), entries 59 and 67).
 
